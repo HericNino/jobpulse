@@ -1,224 +1,224 @@
 {
- "as_of": "2026-11-28",
- "generated_at": "2026-11-28T14:22:56+00:00",
+ "as_of": "2026-11-29",
+ "generated_at": "2026-11-29T14:26:17+00:00",
  "active_days": 14,
  "summary": {
-  "active": 3842,
-  "new_this_week": 1641,
-  "companies": 1283,
-  "remote_share": 0.209,
-  "salary_share": 0.1327,
-  "all_time": 12748
+  "active": 3831,
+  "new_this_week": 1608,
+  "companies": 1281,
+  "remote_share": 0.2101,
+  "salary_share": 0.1336,
+  "all_time": 12866
  },
  "top_skills": [
   {
    "skill": "Scala",
-   "postings": 1369,
-   "companies": 516,
-   "share": 0.3563,
+   "postings": 1363,
+   "companies": 521,
+   "share": 0.3558,
    "category": "Languages"
   },
   {
    "skill": "Python",
-   "postings": 1265,
-   "companies": 577,
-   "share": 0.3293,
+   "postings": 1280,
+   "companies": 582,
+   "share": 0.3341,
    "category": "Languages"
   },
   {
    "skill": "CI/CD",
-   "postings": 696,
-   "companies": 389,
-   "share": 0.1812,
+   "postings": 687,
+   "companies": 387,
+   "share": 0.1793,
    "category": "Cloud & DevOps"
   },
   {
    "skill": "AWS",
-   "postings": 631,
-   "companies": 332,
-   "share": 0.1642,
+   "postings": 628,
+   "companies": 336,
+   "share": 0.1639,
    "category": "Cloud & DevOps"
   },
   {
    "skill": "LLMs",
-   "postings": 626,
-   "companies": 309,
-   "share": 0.1629,
+   "postings": 628,
+   "companies": 310,
+   "share": 0.1639,
    "category": "AI"
   },
   {
    "skill": "SQL",
-   "postings": 581,
-   "companies": 306,
-   "share": 0.1512,
+   "postings": 579,
+   "companies": 305,
+   "share": 0.1511,
    "category": "Languages"
   },
   {
    "skill": "Kubernetes",
-   "postings": 535,
-   "companies": 276,
-   "share": 0.1393,
+   "postings": 532,
+   "companies": 272,
+   "share": 0.1389,
    "category": "Cloud & DevOps"
   },
   {
    "skill": "Azure",
-   "postings": 452,
-   "companies": 256,
-   "share": 0.1176,
+   "postings": 456,
+   "companies": 259,
+   "share": 0.119,
    "category": "Cloud & DevOps"
   },
   {
    "skill": "Machine Learning",
    "postings": 438,
-   "companies": 209,
-   "share": 0.114,
+   "companies": 205,
+   "share": 0.1143,
    "category": "AI"
   },
   {
    "skill": "TypeScript",
-   "postings": 434,
-   "companies": 269,
-   "share": 0.113,
+   "postings": 436,
+   "companies": 270,
+   "share": 0.1138,
    "category": "Languages"
   },
   {
    "skill": "Agile",
-   "postings": 413,
-   "companies": 190,
-   "share": 0.1075,
+   "postings": 419,
+   "companies": 191,
+   "share": 0.1094,
    "category": "Practice"
   },
   {
    "skill": "Docker",
-   "postings": 379,
-   "companies": 214,
-   "share": 0.0986,
+   "postings": 372,
+   "companies": 211,
+   "share": 0.0971,
    "category": "Cloud & DevOps"
   },
   {
    "skill": "GCP",
-   "postings": 371,
-   "companies": 220,
-   "share": 0.0966,
+   "postings": 367,
+   "companies": 219,
+   "share": 0.0958,
    "category": "Cloud & DevOps"
   },
   {
    "skill": "Linux",
-   "postings": 359,
-   "companies": 212,
-   "share": 0.0934,
+   "postings": 356,
+   "companies": 209,
+   "share": 0.0929,
    "category": "Cloud & DevOps"
   },
   {
    "skill": "Java",
-   "postings": 337,
-   "companies": 159,
-   "share": 0.0877,
+   "postings": 330,
+   "companies": 157,
+   "share": 0.0861,
    "category": "Languages"
   },
   {
    "skill": "Terraform",
-   "postings": 301,
-   "companies": 200,
-   "share": 0.0783,
+   "postings": 304,
+   "companies": 202,
+   "share": 0.0794,
    "category": "Cloud & DevOps"
   },
   {
    "skill": "React",
-   "postings": 300,
-   "companies": 206,
-   "share": 0.0781,
+   "postings": 301,
+   "companies": 211,
+   "share": 0.0786,
    "category": "Frontend"
   },
   {
    "skill": "PostgreSQL",
-   "postings": 282,
-   "companies": 166,
-   "share": 0.0734,
+   "postings": 288,
+   "companies": 172,
+   "share": 0.0752,
    "category": "Data"
   },
   {
    "skill": "Git",
-   "postings": 275,
-   "companies": 179,
-   "share": 0.0716,
+   "postings": 276,
+   "companies": 177,
+   "share": 0.072,
    "category": "Practice"
   },
   {
    "skill": "C++",
-   "postings": 261,
-   "companies": 131,
-   "share": 0.0679,
+   "postings": 257,
+   "companies": 127,
+   "share": 0.0671,
    "category": "Languages"
   },
   {
    "skill": "Go",
-   "postings": 234,
-   "companies": 139,
-   "share": 0.0609,
+   "postings": 227,
+   "companies": 137,
+   "share": 0.0593,
    "category": "Languages"
   },
   {
    "skill": "JavaScript",
-   "postings": 212,
-   "companies": 135,
-   "share": 0.0552,
+   "postings": 213,
+   "companies": 136,
+   "share": 0.0556,
    "category": "Languages"
   },
   {
    "skill": "Kafka",
-   "postings": 165,
-   "companies": 84,
-   "share": 0.0429,
+   "postings": 166,
+   "companies": 85,
+   "share": 0.0433,
    "category": "Data"
   },
   {
    "skill": "PyTorch",
-   "postings": 161,
-   "companies": 79,
-   "share": 0.0419,
+   "postings": 159,
+   "companies": 78,
+   "share": 0.0415,
    "category": "AI"
   },
   {
    "skill": "REST APIs",
-   "postings": 157,
-   "companies": 100,
-   "share": 0.0409,
+   "postings": 159,
+   "companies": 101,
+   "share": 0.0415,
    "category": "Backend"
   },
   {
    "skill": "Kotlin",
-   "postings": 148,
-   "companies": 61,
-   "share": 0.0385,
+   "postings": 144,
+   "companies": 59,
+   "share": 0.0376,
    "category": "Languages"
   },
   {
-   "skill": "Snowflake",
-   "postings": 136,
-   "companies": 80,
-   "share": 0.0354,
-   "category": "Data"
-  },
-  {
-   "skill": "Testing",
-   "postings": 132,
-   "companies": 87,
-   "share": 0.0344,
-   "category": "Practice"
-  },
-  {
    "skill": "Microservices",
-   "postings": 131,
-   "companies": 84,
-   "share": 0.0341,
+   "postings": 133,
+   "companies": 85,
+   "share": 0.0347,
    "category": "Backend"
   },
   {
+   "skill": "Testing",
+   "postings": 133,
+   "companies": 88,
+   "share": 0.0347,
+   "category": "Practice"
+  },
+  {
+   "skill": "Snowflake",
+   "postings": 132,
+   "companies": 78,
+   "share": 0.0345,
+   "category": "Data"
+  },
+  {
    "skill": "Node.js",
-   "postings": 127,
-   "companies": 91,
-   "share": 0.0331,
+   "postings": 130,
+   "companies": 94,
+   "share": 0.0339,
    "category": "Backend"
   }
  ],
@@ -251,6 +251,10 @@
    {
     "week": "2026-11-16",
     "total": 1757
+   },
+   {
+    "week": "2026-11-23",
+    "total": 1608
    }
   ],
   "series": [
@@ -263,7 +267,8 @@
      0.3639,
      0.3719,
      0.3754,
-     0.3711
+     0.3711,
+     0.3458
     ]
    },
    {
@@ -275,7 +280,8 @@
      0.3385,
      0.3374,
      0.3595,
-     0.3256
+     0.3256,
+     0.3445
     ]
    },
    {
@@ -287,7 +293,8 @@
      0.1897,
      0.1681,
      0.1989,
-     0.1736
+     0.1736,
+     0.1803
     ]
    },
    {
@@ -299,7 +306,8 @@
      0.1996,
      0.1626,
      0.1783,
-     0.1577
+     0.1577,
+     0.1648
     ]
    },
    {
@@ -311,7 +319,8 @@
      0.1816,
      0.1798,
      0.1553,
-     0.1827
+     0.1827,
+     0.1511
     ]
    },
    {
@@ -323,7 +332,8 @@
      0.1513,
      0.1379,
      0.147,
-     0.1497
+     0.1497,
+     0.1468
     ]
    },
    {
@@ -335,7 +345,8 @@
      0.1581,
      0.1256,
      0.1647,
-     0.1372
+     0.1372,
+     0.13
     ]
    },
    {
@@ -347,7 +358,8 @@
      0.1414,
      0.1213,
      0.1192,
-     0.1059
+     0.1059,
+     0.1281
     ]
    }
   ]
@@ -356,112 +368,112 @@
   {
    "a": "Python",
    "b": "Scala",
-   "postings": 555
+   "postings": 561
   },
   {
    "a": "Python",
    "b": "SQL",
-   "postings": 391
-  },
-  {
-   "a": "CI/CD",
-   "b": "Python",
-   "postings": 366
+   "postings": 396
   },
   {
    "a": "LLMs",
+   "b": "Python",
+   "postings": 363
+  },
+  {
+   "a": "CI/CD",
    "b": "Python",
    "postings": 361
   },
   {
    "a": "AWS",
    "b": "Scala",
-   "postings": 346
+   "postings": 339
   },
   {
    "a": "AWS",
    "b": "Python",
-   "postings": 325
+   "postings": 334
   },
   {
    "a": "LLMs",
    "b": "Scala",
-   "postings": 315
+   "postings": 312
   },
   {
    "a": "Machine Learning",
    "b": "Python",
-   "postings": 297
-  },
-  {
-   "a": "CI/CD",
-   "b": "Scala",
-   "postings": 290
+   "postings": 299
   },
   {
    "a": "CI/CD",
    "b": "Kubernetes",
-   "postings": 286
+   "postings": 281
   },
   {
-   "a": "AWS",
-   "b": "GCP",
-   "postings": 284
+   "a": "CI/CD",
+   "b": "Scala",
+   "postings": 281
   },
   {
    "a": "AWS",
    "b": "CI/CD",
-   "postings": 283
+   "postings": 279
+  },
+  {
+   "a": "AWS",
+   "b": "GCP",
+   "postings": 277
   },
   {
    "a": "AWS",
    "b": "Azure",
-   "postings": 275
+   "postings": 276
   },
   {
    "a": "Kubernetes",
    "b": "Scala",
-   "postings": 273
+   "postings": 269
   },
   {
    "a": "Kubernetes",
    "b": "Python",
-   "postings": 263
+   "postings": 262
   },
   {
    "a": "AWS",
    "b": "Kubernetes",
-   "postings": 246
+   "postings": 242
   },
   {
    "a": "Docker",
    "b": "Python",
-   "postings": 240
+   "postings": 239
   },
   {
    "a": "Machine Learning",
    "b": "Scala",
-   "postings": 238
+   "postings": 233
   },
   {
    "a": "Azure",
    "b": "GCP",
-   "postings": 224
+   "postings": 229
   },
   {
    "a": "CI/CD",
    "b": "Docker",
-   "postings": 224
+   "postings": 219
   },
   {
    "a": "Docker",
    "b": "Kubernetes",
-   "postings": 223
+   "postings": 217
   },
   {
    "a": "SQL",
    "b": "Scala",
-   "postings": 221
+   "postings": 215
   },
   {
    "a": "React",
@@ -469,118 +481,103 @@
    "postings": 214
   },
   {
-   "a": "CI/CD",
-   "b": "Terraform",
-   "postings": 211
-  },
-  {
    "a": "Python",
    "b": "TypeScript",
-   "postings": 207
+   "postings": 209
   },
   {
-   "a": "GCP",
-   "b": "Scala",
-   "postings": 200
+   "a": "CI/CD",
+   "b": "Terraform",
+   "postings": 204
   },
   {
    "a": "AWS",
    "b": "Terraform",
-   "postings": 196
-  },
-  {
-   "a": "Linux",
-   "b": "Python",
-   "postings": 194
-  },
-  {
-   "a": "Kubernetes",
-   "b": "Terraform",
-   "postings": 193
-  },
-  {
-   "a": "LLMs",
-   "b": "Machine Learning",
-   "postings": 188
-  },
-  {
-   "a": "GCP",
-   "b": "Python",
-   "postings": 187
-  },
-  {
-   "a": "Python",
-   "b": "Terraform",
-   "postings": 185
+   "postings": 200
   },
   {
    "a": "Azure",
    "b": "Python",
-   "postings": 184
+   "postings": 192
   },
   {
-   "a": "AWS",
-   "b": "Docker",
+   "a": "Kubernetes",
+   "b": "Terraform",
+   "postings": 192
+  },
+  {
+   "a": "Linux",
+   "b": "Python",
+   "postings": 192
+  },
+  {
+   "a": "GCP",
+   "b": "Python",
+   "postings": 191
+  },
+  {
+   "a": "GCP",
+   "b": "Scala",
+   "postings": 191
+  },
+  {
+   "a": "LLMs",
+   "b": "Machine Learning",
+   "postings": 183
+  },
+  {
+   "a": "Python",
+   "b": "Terraform",
    "postings": 183
   },
   {
    "a": "Scala",
    "b": "TypeScript",
-   "postings": 181
+   "postings": 178
+  },
+  {
+   "a": "AWS",
+   "b": "Docker",
+   "postings": 177
   },
   {
    "a": "AWS",
    "b": "LLMs",
-   "postings": 177
+   "postings": 176
   },
   {
    "a": "Azure",
    "b": "CI/CD",
-   "postings": 174
-  },
-  {
-   "a": "CI/CD",
-   "b": "TypeScript",
-   "postings": 174
+   "postings": 173
   },
   {
    "a": "C++",
    "b": "Python",
-   "postings": 173
+   "postings": 172
+  },
+  {
+   "a": "CI/CD",
+   "b": "TypeScript",
+   "postings": 172
   },
   {
    "a": "Azure",
    "b": "Scala",
+   "postings": 169
+  },
+  {
+   "a": "Git",
+   "b": "Python",
    "postings": 168
   },
   {
    "a": "CI/CD",
    "b": "LLMs",
-   "postings": 166
-  },
-  {
-   "a": "Git",
-   "b": "Python",
-   "postings": 165
-  },
-  {
-   "a": "AWS",
-   "b": "SQL",
-   "postings": 157
+   "postings": 163
   },
   {
    "a": "CI/CD",
    "b": "Git",
-   "postings": 157
-  },
-  {
-   "a": "GCP",
-   "b": "Kubernetes",
-   "postings": 157
-  },
-  {
-   "a": "Docker",
-   "b": "Scala",
    "postings": 156
   },
   {
@@ -589,193 +586,198 @@
    "postings": 156
   },
   {
-   "a": "CI/CD",
-   "b": "GCP",
+   "a": "AWS",
+   "b": "SQL",
+   "postings": 155
+  },
+  {
+   "a": "GCP",
+   "b": "Kubernetes",
    "postings": 155
   },
   {
    "a": "CI/CD",
-   "b": "SQL",
-   "postings": 153
+   "b": "GCP",
+   "postings": 151
   },
   {
    "a": "CI/CD",
-   "b": "Java",
+   "b": "SQL",
    "postings": 149
   },
   {
-   "a": "Agile",
-   "b": "CI/CD",
-   "postings": 145
+   "a": "Docker",
+   "b": "Scala",
+   "postings": 149
   },
   {
    "a": "PostgreSQL",
    "b": "Python",
-   "postings": 142
+   "postings": 148
+  },
+  {
+   "a": "CI/CD",
+   "b": "Java",
+   "postings": 147
   },
   {
    "a": "Azure",
    "b": "Kubernetes",
-   "postings": 140
+   "postings": 144
+  },
+  {
+   "a": "Agile",
+   "b": "CI/CD",
+   "postings": 143
   },
   {
    "a": "Agile",
    "b": "Python",
-   "postings": 139
+   "postings": 143
   },
   {
    "a": "Java",
+   "b": "Python",
+   "postings": 140
+  },
+  {
+   "a": "PostgreSQL",
    "b": "Scala",
    "postings": 138
   },
   {
    "a": "PyTorch",
    "b": "Python",
-   "postings": 138
+   "postings": 137
   },
   {
-   "a": "Java",
-   "b": "Python",
-   "postings": 137
+   "a": "CI/CD",
+   "b": "PostgreSQL",
+   "postings": 136
   },
   {
    "a": "LLMs",
    "b": "TypeScript",
-   "postings": 137
-  },
-  {
-   "a": "PostgreSQL",
-   "b": "Scala",
-   "postings": 137
-  },
-  {
-   "a": "React",
-   "b": "Scala",
-   "postings": 137
-  },
-  {
-   "a": "Kubernetes",
-   "b": "LLMs",
    "postings": 136
   },
   {
    "a": "Go",
    "b": "Python",
-   "postings": 135
-  },
-  {
-   "a": "Go",
-   "b": "Scala",
-   "postings": 135
-  },
-  {
-   "a": "CI/CD",
-   "b": "PostgreSQL",
    "postings": 134
   },
   {
-   "a": "AWS",
-   "b": "Machine Learning",
+   "a": "React",
+   "b": "Scala",
+   "postings": 134
+  },
+  {
+   "a": "Java",
+   "b": "Scala",
+   "postings": 133
+  },
+  {
+   "a": "Kubernetes",
+   "b": "LLMs",
    "postings": 133
   },
   {
    "a": "PostgreSQL",
    "b": "TypeScript",
-   "postings": 125
+   "postings": 131
   },
   {
    "a": "Go",
-   "b": "Kubernetes",
-   "postings": 124
+   "b": "Scala",
+   "postings": 129
   },
   {
-   "a": "CI/CD",
-   "b": "Linux",
-   "postings": 122
+   "a": "AWS",
+   "b": "Machine Learning",
+   "postings": 128
   },
   {
    "a": "Kubernetes",
    "b": "PostgreSQL",
-   "postings": 120
-  },
-  {
-   "a": "GCP",
-   "b": "LLMs",
-   "postings": 119
-  },
-  {
-   "a": "LLMs",
-   "b": "SQL",
-   "postings": 119
-  },
-  {
-   "a": "Linux",
-   "b": "Scala",
-   "postings": 119
+   "postings": 123
   },
   {
    "a": "AWS",
    "b": "TypeScript",
+   "postings": 121
+  },
+  {
+   "a": "Python",
+   "b": "React",
+   "postings": 120
+  },
+  {
+   "a": "Go",
+   "b": "Kubernetes",
+   "postings": 119
+  },
+  {
+   "a": "AWS",
+   "b": "PostgreSQL",
+   "postings": 118
+  },
+  {
+   "a": "LLMs",
+   "b": "SQL",
+   "postings": 118
+  },
+  {
+   "a": "Linux",
+   "b": "Scala",
+   "postings": 118
+  },
+  {
+   "a": "CI/CD",
+   "b": "Linux",
    "postings": 117
   },
   {
-   "a": "Docker",
-   "b": "GCP",
+   "a": "GCP",
+   "b": "LLMs",
    "postings": 117
   },
   {
    "a": "Java",
    "b": "TypeScript",
-   "postings": 117
-  },
-  {
-   "a": "Kubernetes",
-   "b": "Linux",
    "postings": 117
   },
   {
    "a": "JavaScript",
    "b": "TypeScript",
-   "postings": 116
+   "postings": 117
   },
   {
-   "a": "Azure",
-   "b": "LLMs",
-   "postings": 114
+   "a": "Kubernetes",
+   "b": "Linux",
+   "postings": 117
   },
   {
    "a": "Docker",
    "b": "PostgreSQL",
-   "postings": 114
-  },
-  {
-   "a": "Python",
-   "b": "React",
-   "postings": 114
+   "postings": 115
   },
   {
    "a": "Azure",
    "b": "SQL",
+   "postings": 114
+  },
+  {
+   "a": "Azure",
+   "b": "LLMs",
    "postings": 113
   },
   {
-   "a": "Java",
-   "b": "Kubernetes",
-   "postings": 112
-  },
-  {
-   "a": "PyTorch",
-   "b": "Scala",
-   "postings": 112
-  },
-  {
-   "a": "AWS",
-   "b": "PostgreSQL",
-   "postings": 111
+   "a": "Machine Learning",
+   "b": "SQL",
+   "postings": 113
   },
   {
    "a": "Docker",
-   "b": "LLMs",
+   "b": "GCP",
    "postings": 111
   },
   {
@@ -784,28 +786,33 @@
    "postings": 110
   },
   {
-   "a": "Machine Learning",
-   "b": "SQL",
+   "a": "PyTorch",
+   "b": "Scala",
    "postings": 109
+  },
+  {
+   "a": "Java",
+   "b": "Kubernetes",
+   "postings": 108
   },
   {
    "a": "Machine Learning",
    "b": "PyTorch",
-   "postings": 108
-  },
-  {
-   "a": "Docker",
-   "b": "Terraform",
    "postings": 107
   },
   {
-   "a": "AWS",
-   "b": "Java",
+   "a": "PostgreSQL",
+   "b": "React",
+   "postings": 107
+  },
+  {
+   "a": "Docker",
+   "b": "LLMs",
    "postings": 106
   },
   {
    "a": "Docker",
-   "b": "SQL",
+   "b": "Terraform",
    "postings": 106
   },
   {
@@ -814,14 +821,9 @@
    "postings": 106
   },
   {
-   "a": "Kafka",
-   "b": "Kubernetes",
-   "postings": 106
-  },
-  {
    "a": "JavaScript",
    "b": "Python",
-   "postings": 105
+   "postings": 106
   },
   {
    "a": "CI/CD",
@@ -829,144 +831,149 @@
    "postings": 104
   },
   {
+   "a": "Kafka",
+   "b": "Kubernetes",
+   "postings": 104
+  },
+  {
+   "a": "Docker",
+   "b": "SQL",
+   "postings": 102
+  },
+  {
+   "a": "AWS",
+   "b": "Java",
+   "postings": 101
+  },
+  {
    "a": "Azure",
    "b": "Docker",
-   "postings": 103
-  },
-  {
-   "a": "Docker",
-   "b": "TypeScript",
-   "postings": 100
-  },
-  {
-   "a": "C++",
-   "b": "Linux",
-   "postings": 98
-  },
-  {
-   "a": "PostgreSQL",
-   "b": "React",
-   "postings": 98
-  },
-  {
-   "a": "Docker",
-   "b": "React",
-   "postings": 97
+   "postings": 101
   },
   {
    "a": "Agile",
    "b": "Scala",
-   "postings": 95
-  },
-  {
-   "a": "GCP",
-   "b": "Terraform",
-   "postings": 95
+   "postings": 97
   },
   {
    "a": "Azure",
    "b": "Terraform",
-   "postings": 94
-  },
-  {
-   "a": "Airflow",
-   "b": "Python",
-   "postings": 93
-  },
-  {
-   "a": "Kubernetes",
-   "b": "SQL",
-   "postings": 93
-  },
-  {
-   "a": "Kafka",
-   "b": "Scala",
-   "postings": 91
-  },
-  {
-   "a": "CI/CD",
-   "b": "Go",
-   "postings": 90
-  },
-  {
-   "a": "Kafka",
-   "b": "Python",
-   "postings": 90
-  },
-  {
-   "a": "AWS",
-   "b": "Agile",
-   "postings": 89
+   "postings": 97
   },
   {
    "a": "Docker",
-   "b": "Git",
-   "postings": 89
+   "b": "TypeScript",
+   "postings": 97
+  },
+  {
+   "a": "C++",
+   "b": "Linux",
+   "postings": 96
+  },
+  {
+   "a": "Docker",
+   "b": "React",
+   "postings": 94
   },
   {
    "a": "GCP",
-   "b": "SQL",
-   "postings": 88
+   "b": "Terraform",
+   "postings": 93
   },
   {
    "a": "Node.js",
    "b": "TypeScript",
-   "postings": 88
+   "postings": 92
+  },
+  {
+   "a": "Kafka",
+   "b": "Python",
+   "postings": 91
+  },
+  {
+   "a": "AWS",
+   "b": "Agile",
+   "postings": 90
   },
   {
    "a": "CI/CD",
-   "b": "Kafka",
-   "postings": 87
+   "b": "Go",
+   "postings": 88
   },
   {
    "a": "Docker",
-   "b": "Machine Learning",
-   "postings": 87
-  },
-  {
-   "a": "Kubernetes",
-   "b": "TypeScript",
-   "postings": 87
-  },
-  {
-   "a": "SQL",
-   "b": "dbt",
-   "postings": 87
+   "b": "Git",
+   "postings": 88
   },
   {
    "a": "Java",
    "b": "Spring",
-   "postings": 86
+   "postings": 88
   },
   {
-   "a": "LLMs",
-   "b": "PyTorch",
-   "postings": 86
-  },
-  {
-   "a": "Docker",
-   "b": "Linux",
-   "postings": 85
-  },
-  {
-   "a": "C++",
+   "a": "Kafka",
    "b": "Scala",
-   "postings": 84
+   "postings": 88
+  },
+  {
+   "a": "Kubernetes",
+   "b": "SQL",
+   "postings": 87
+  },
+  {
+   "a": "Airflow",
+   "b": "Python",
+   "postings": 86
   },
   {
    "a": "CI/CD",
-   "b": "Machine Learning",
-   "postings": 84
+   "b": "Kafka",
+   "postings": 86
   },
   {
-   "a": "Docker",
-   "b": "Java",
+   "a": "Agile",
+   "b": "Azure",
    "postings": 84
   },
   {
    "a": "SQL",
-   "b": "TypeScript",
+   "b": "Snowflake",
    "postings": 84
+  },
+  {
+   "a": "SQL",
+   "b": "dbt",
+   "postings": 84
+  },
+  {
+   "a": "AWS",
+   "b": "Go",
+   "postings": 83
+  },
+  {
+   "a": "Agile",
+   "b": "TypeScript",
+   "postings": 83
+  },
+  {
+   "a": "CI/CD",
+   "b": "Machine Learning",
+   "postings": 83
+  },
+  {
+   "a": "Docker",
+   "b": "Machine Learning",
+   "postings": 83
+  },
+  {
+   "a": "GCP",
+   "b": "SQL",
+   "postings": 83
+  },
+  {
+   "a": "Kubernetes",
+   "b": "TypeScript",
+   "postings": 83
   },
   {
    "a": "LLMs",
@@ -974,104 +981,119 @@
    "postings": 83
   },
   {
-   "a": "Python",
-   "b": "dbt",
-   "postings": 83
+   "a": "Docker",
+   "b": "Linux",
+   "postings": 82
   },
   {
-   "a": "AWS",
-   "b": "Go",
+   "a": "JavaScript",
+   "b": "React",
+   "postings": 82
+  },
+  {
+   "a": "LLMs",
+   "b": "PyTorch",
+   "postings": 82
+  },
+  {
+   "a": "SQL",
+   "b": "TypeScript",
    "postings": 82
   },
   {
    "a": "AWS",
    "b": "Kafka",
-   "postings": 82
+   "postings": 81
+  },
+  {
+   "a": "C++",
+   "b": "Scala",
+   "postings": 81
+  },
+  {
+   "a": "Docker",
+   "b": "Java",
+   "postings": 81
   },
   {
    "a": "GCP",
    "b": "Machine Learning",
-   "postings": 82
-  },
-  {
-   "a": "SQL",
-   "b": "Snowflake",
-   "postings": 82
-  },
-  {
-   "a": "Agile",
-   "b": "Azure",
    "postings": 81
   },
   {
-   "a": "JavaScript",
-   "b": "React",
-   "postings": 81
-  },
-  {
-   "a": "Kubernetes",
-   "b": "Machine Learning",
-   "postings": 81
+   "a": "Python",
+   "b": "dbt",
+   "postings": 80
   },
   {
    "a": "Agile",
    "b": "Java",
-   "postings": 80
-  },
-  {
-   "a": "Agile",
-   "b": "TypeScript",
-   "postings": 80
-  },
-  {
-   "a": "Airflow",
-   "b": "SQL",
-   "postings": 79
-  },
-  {
-   "a": "Java",
-   "b": "Kotlin",
-   "postings": 79
-  },
-  {
-   "a": "Java",
-   "b": "SQL",
-   "postings": 79
-  },
-  {
-   "a": "AWS",
-   "b": "Linux",
    "postings": 78
-  },
-  {
-   "a": "Java",
-   "b": "React",
-   "postings": 78
-  },
-  {
-   "a": "JavaScript",
-   "b": "Scala",
-   "postings": 78
-  },
-  {
-   "a": "Agile",
-   "b": "SQL",
-   "postings": 75
-  },
-  {
-   "a": "AWS",
-   "b": "Git",
-   "postings": 74
-  },
-  {
-   "a": "Linux",
-   "b": "Terraform",
-   "postings": 74
   },
   {
    "a": "Python",
    "b": "Snowflake",
+   "postings": 78
+  },
+  {
+   "a": "AWS",
+   "b": "Linux",
+   "postings": 77
+  },
+  {
+   "a": "Agile",
+   "b": "SQL",
+   "postings": 77
+  },
+  {
+   "a": "Kubernetes",
+   "b": "Machine Learning",
+   "postings": 77
+  },
+  {
+   "a": "Java",
+   "b": "Kotlin",
+   "postings": 76
+  },
+  {
+   "a": "Java",
+   "b": "SQL",
+   "postings": 76
+  },
+  {
+   "a": "JavaScript",
+   "b": "Scala",
+   "postings": 76
+  },
+  {
+   "a": "Java",
+   "b": "React",
+   "postings": 75
+  },
+  {
+   "a": "LLMs",
+   "b": "Terraform",
+   "postings": 75
+  },
+  {
+   "a": "Linux",
+   "b": "Terraform",
+   "postings": 75
+  },
+  {
+   "a": "FastAPI",
+   "b": "Python",
    "postings": 74
+  },
+  {
+   "a": "Agile",
+   "b": "Kubernetes",
+   "postings": 73
+  },
+  {
+   "a": "Airflow",
+   "b": "SQL",
+   "postings": 73
   },
   {
    "a": "Android",
@@ -1079,8 +1101,8 @@
    "postings": 73
   },
   {
-   "a": "Git",
-   "b": "Scala",
+   "a": "Java",
+   "b": "Kafka",
    "postings": 73
   },
   {
@@ -1089,84 +1111,64 @@
    "postings": 73
   },
   {
-   "a": "Kubernetes",
-   "b": "React",
-   "postings": 73
-  },
-  {
-   "a": "LLMs",
+   "a": "PostgreSQL",
    "b": "Terraform",
    "postings": 73
   },
   {
-   "a": "Agile",
-   "b": "Kubernetes",
+   "a": "AWS",
+   "b": "Git",
    "postings": 72
-  },
-  {
-   "a": "FastAPI",
-   "b": "Python",
-   "postings": 72
-  },
-  {
-   "a": "Go",
-   "b": "TypeScript",
-   "postings": 72
-  },
-  {
-   "a": "Java",
-   "b": "Kafka",
-   "postings": 72
-  },
-  {
-   "a": "CI/CD",
-   "b": "Microservices",
-   "postings": 70
-  },
-  {
-   "a": "Kubernetes",
-   "b": "Microservices",
-   "postings": 70
   },
   {
    "a": "Node.js",
    "b": "React",
-   "postings": 70
-  },
-  {
-   "a": "Azure",
-   "b": "Machine Learning",
-   "postings": 69
-  },
-  {
-   "a": ".NET",
-   "b": "C#",
-   "postings": 68
+   "postings": 72
   },
   {
    "a": "CI/CD",
-   "b": "Testing",
-   "postings": 68
+   "b": "Microservices",
+   "postings": 71
   },
   {
    "a": "Kafka",
    "b": "PostgreSQL",
-   "postings": 68
+   "postings": 71
   },
   {
-   "a": "PostgreSQL",
-   "b": "SQL",
-   "postings": 68
+   "a": "Kubernetes",
+   "b": "Microservices",
+   "postings": 71
+  },
+  {
+   "a": "Azure",
+   "b": "Machine Learning",
+   "postings": 70
+  },
+  {
+   "a": "Git",
+   "b": "Scala",
+   "postings": 70
+  },
+  {
+   "a": "Kubernetes",
+   "b": "React",
+   "postings": 70
   },
   {
    "a": "Python",
    "b": "REST APIs",
-   "postings": 68
+   "postings": 70
+  },
+  {
+   "a": "Go",
+   "b": "TypeScript",
+   "postings": 69
   },
   {
    "a": "Python",
    "b": "Spark",
-   "postings": 68
+   "postings": 69
   },
   {
    "a": "Scala",
@@ -1174,33 +1176,38 @@
    "postings": 68
   },
   {
-   "a": "Azure",
+   "a": "Agile",
    "b": "Git",
+   "postings": 67
+  },
+  {
+   "a": "CI/CD",
+   "b": "Testing",
    "postings": 67
   },
   {
    "a": "PostgreSQL",
-   "b": "Terraform",
+   "b": "SQL",
    "postings": 67
-  },
-  {
-   "a": "Agile",
-   "b": "Git",
-   "postings": 65
-  },
-  {
-   "a": "GCP",
-   "b": "React",
-   "postings": 65
   },
   {
    "a": "SQL",
    "b": "Spark",
+   "postings": 66
+  },
+  {
+   "a": ".NET",
+   "b": "C#",
+   "postings": 65
+  },
+  {
+   "a": "Azure",
+   "b": "Git",
    "postings": 65
   },
   {
    "a": "AWS",
-   "b": "Airflow",
+   "b": "Snowflake",
    "postings": 64
   },
   {
@@ -1209,18 +1216,8 @@
    "postings": 64
   },
   {
-   "a": "Kotlin",
-   "b": "Scala",
-   "postings": 64
-  },
-  {
-   "a": "Python",
-   "b": "Rust",
-   "postings": 64
-  },
-  {
-   "a": "AWS",
-   "b": "Snowflake",
+   "a": "Terraform",
+   "b": "TypeScript",
    "postings": 63
   },
   {
@@ -1229,109 +1226,94 @@
    "postings": 62
   },
   {
-   "a": "CI/CD",
-   "b": "Kotlin",
-   "postings": 62
-  },
-  {
-   "a": "Git",
-   "b": "Java",
-   "postings": 62
-  },
-  {
-   "a": "Go",
-   "b": "Terraform",
-   "postings": 62
-  },
-  {
    "a": "GCP",
-   "b": "TypeScript",
-   "postings": 61
+   "b": "React",
+   "postings": 62
+  },
+  {
+   "a": "Python",
+   "b": "Rust",
+   "postings": 62
   },
   {
    "a": "Python",
    "b": "Testing",
-   "postings": 61
-  },
-  {
-   "a": "Angular",
-   "b": "TypeScript",
-   "postings": 60
-  },
-  {
-   "a": "Go",
-   "b": "Java",
-   "postings": 60
-  },
-  {
-   "a": "Power BI",
-   "b": "SQL",
-   "postings": 60
-  },
-  {
-   "a": "Terraform",
-   "b": "TypeScript",
-   "postings": 60
-  },
-  {
-   "a": "Agile",
-   "b": "Docker",
-   "postings": 59
-  },
-  {
-   "a": "Agile",
-   "b": "GCP",
-   "postings": 58
+   "postings": 62
   },
   {
    "a": "GCP",
    "b": "PostgreSQL",
-   "postings": 58
+   "postings": 61
   },
   {
    "a": "Git",
-   "b": "TypeScript",
-   "postings": 58
+   "b": "Java",
+   "postings": 61
   },
   {
    "a": "Go",
-   "b": "Linux",
-   "postings": 58
-  },
-  {
-   "a": "Azure",
-   "b": "Java",
-   "postings": 57
-  },
-  {
-   "a": "CI/CD",
-   "b": "JavaScript",
-   "postings": 57
-  },
-  {
-   "a": "JavaScript",
-   "b": "SQL",
-   "postings": 57
+   "b": "Terraform",
+   "postings": 61
   },
   {
    "a": "Kotlin",
+   "b": "Scala",
+   "postings": 61
+  },
+  {
+   "a": "AWS",
+   "b": "Airflow",
+   "postings": 60
+  },
+  {
+   "a": "Agile",
+   "b": "GCP",
+   "postings": 60
+  },
+  {
+   "a": "CI/CD",
+   "b": "Kotlin",
+   "postings": 60
+  },
+  {
+   "a": "GCP",
    "b": "TypeScript",
-   "postings": 57
+   "postings": 60
   },
   {
    "a": "LLMs",
    "b": "PostgreSQL",
-   "postings": 57
+   "postings": 60
+  },
+  {
+   "a": "Angular",
+   "b": "TypeScript",
+   "postings": 59
+  },
+  {
+   "a": "Power BI",
+   "b": "SQL",
+   "postings": 59
+  },
+  {
+   "a": "Go",
+   "b": "Java",
+   "postings": 58
   },
   {
    "a": "Microservices",
-   "b": "Scala",
+   "b": "Python",
+   "postings": 58
+  },
+  {
+   "a": "Agile",
+   "b": "Docker",
    "postings": 57
   },
   {
-   "a": "React",
-   "b": "SQL",
-   "postings": 57
+   "a": "CSS",
+   "b": "TypeScript",
+   "postings": 56
   },
   {
    "a": "Git",
@@ -1339,28 +1321,38 @@
    "postings": 56
   },
   {
-   "a": "Kafka",
+   "a": "Git",
+   "b": "TypeScript",
+   "postings": 56
+  },
+  {
+   "a": "JavaScript",
    "b": "SQL",
    "postings": 56
   },
   {
-   "a": "Microservices",
-   "b": "Python",
+   "a": "Kotlin",
+   "b": "TypeScript",
    "postings": 56
   },
   {
-   "a": "REST APIs",
+   "a": "Microservices",
    "b": "Scala",
    "postings": 56
   },
   {
-   "a": "SQL",
-   "b": "Terraform",
-   "postings": 56
+   "a": "Agile",
+   "b": "LLMs",
+   "postings": 55
   },
   {
-   "a": "CSS",
-   "b": "TypeScript",
+   "a": "Azure",
+   "b": "Java",
+   "postings": 55
+  },
+  {
+   "a": "Go",
+   "b": "Linux",
    "postings": 55
   },
   {
@@ -1369,18 +1361,33 @@
    "postings": 55
   },
   {
-   "a": "Agile",
-   "b": "LLMs",
+   "a": "AWS",
+   "b": "Microservices",
    "postings": 54
   },
   {
-   "a": "Java",
+   "a": "CI/CD",
    "b": "JavaScript",
    "postings": 54
   },
   {
-   "a": "Android",
-   "b": "Kotlin",
+   "a": "Kafka",
+   "b": "SQL",
+   "postings": 54
+  },
+  {
+   "a": "REST APIs",
+   "b": "Scala",
+   "postings": 54
+  },
+  {
+   "a": "React",
+   "b": "SQL",
+   "postings": 54
+  },
+  {
+   "a": "Agile",
+   "b": "JavaScript",
    "postings": 53
   },
   {
@@ -1389,8 +1396,8 @@
    "postings": 53
   },
   {
-   "a": "Docker",
-   "b": "Kafka",
+   "a": "CSS",
+   "b": "React",
    "postings": 53
   },
   {
@@ -1399,8 +1406,18 @@
    "postings": 53
   },
   {
+   "a": "Java",
+   "b": "JavaScript",
+   "postings": 53
+  },
+  {
    "a": "Node.js",
    "b": "Python",
+   "postings": 53
+  },
+  {
+   "a": "Node.js",
+   "b": "Scala",
    "postings": 53
   },
   {
@@ -1409,28 +1426,8 @@
    "postings": 53
   },
   {
-   "a": "Rust",
-   "b": "Scala",
-   "postings": 53
-  },
-  {
-   "a": "AWS",
-   "b": "Microservices",
-   "postings": 52
-  },
-  {
-   "a": "Airflow",
-   "b": "CI/CD",
-   "postings": 52
-  },
-  {
-   "a": "GCP",
-   "b": "Java",
-   "postings": 52
-  },
-  {
-   "a": "Git",
-   "b": "LLMs",
+   "a": "Android",
+   "b": "Kotlin",
    "postings": 52
   },
   {
@@ -1439,53 +1436,53 @@
    "postings": 52
   },
   {
-   "a": "Kafka",
-   "b": "Terraform",
-   "postings": 52
-  },
-  {
    "a": "Next.js",
    "b": "TypeScript",
    "postings": 52
   },
   {
-   "a": "Node.js",
-   "b": "Scala",
+   "a": "SQL",
+   "b": "Tableau",
    "postings": 52
   },
   {
-   "a": ".NET",
-   "b": "Azure",
+   "a": "AWS",
+   "b": "Node.js",
    "postings": 51
   },
   {
-   "a": "Agile",
-   "b": "JavaScript",
+   "a": "Docker",
+   "b": "Kafka",
    "postings": 51
-  },
-  {
-   "a": "CSS",
-   "b": "React",
-   "postings": 51
-  },
-  {
-   "a": "Testing",
-   "b": "TypeScript",
-   "postings": 51
-  },
-  {
-   "a": "C++",
-   "b": "CI/CD",
-   "postings": 50
   },
   {
    "a": "Git",
    "b": "Linux",
+   "postings": 51
+  },
+  {
+   "a": "Kafka",
+   "b": "Terraform",
+   "postings": 51
+  },
+  {
+   "a": "C#",
+   "b": "Python",
    "postings": 50
   },
   {
-   "a": "JavaScript",
+   "a": "CI/CD",
+   "b": "Spring",
+   "postings": 50
+  },
+  {
+   "a": "Git",
    "b": "LLMs",
+   "postings": 50
+  },
+  {
+   "a": "LLMs",
+   "b": "Node.js",
    "postings": 50
   },
   {
@@ -1495,27 +1492,27 @@
   },
   {
    "a": "SQL",
-   "b": "Tableau",
+   "b": "Terraform",
    "postings": 50
   },
   {
-   "a": "Airflow",
-   "b": "Scala",
+   "a": "Testing",
+   "b": "TypeScript",
+   "postings": 50
+  },
+  {
+   "a": ".NET",
+   "b": "Azure",
    "postings": 49
   },
   {
-   "a": "Airflow",
-   "b": "dbt",
+   "a": "Agile",
+   "b": "PostgreSQL",
    "postings": 49
   },
   {
-   "a": "C#",
-   "b": "Python",
-   "postings": 49
-  },
-  {
-   "a": "Docker",
-   "b": "PyTorch",
+   "a": "GCP",
+   "b": "Java",
    "postings": 49
   },
   {
@@ -1529,53 +1526,78 @@
    "postings": 49
   },
   {
-   "a": "Agile",
-   "b": "PostgreSQL",
+   "a": "Airflow",
+   "b": "CI/CD",
    "postings": 48
-  },
-  {
-   "a": "CI/CD",
-   "b": "Spring",
-   "postings": 48
-  },
-  {
-   "a": "AWS",
-   "b": "Node.js",
-   "postings": 47
-  },
-  {
-   "a": "LLMs",
-   "b": "Node.js",
-   "postings": 47
-  },
-  {
-   "a": "AWS",
-   "b": "REST APIs",
-   "postings": 46
-  },
-  {
-   "a": "Kubernetes",
-   "b": "REST APIs",
-   "postings": 46
-  },
-  {
-   "a": "AWS",
-   "b": "dbt",
-   "postings": 45
-  },
-  {
-   "a": "Agile",
-   "b": "React",
-   "postings": 45
   },
   {
    "a": "Azure",
    "b": "Linux",
-   "postings": 45
+   "postings": 48
+  },
+  {
+   "a": "C++",
+   "b": "CI/CD",
+   "postings": 48
+  },
+  {
+   "a": "Docker",
+   "b": "PyTorch",
+   "postings": 48
+  },
+  {
+   "a": "JavaScript",
+   "b": "LLMs",
+   "postings": 48
+  },
+  {
+   "a": "Rust",
+   "b": "Scala",
+   "postings": 48
+  },
+  {
+   "a": "AWS",
+   "b": "REST APIs",
+   "postings": 47
+  },
+  {
+   "a": "Agile",
+   "b": "React",
+   "postings": 47
+  },
+  {
+   "a": "Airflow",
+   "b": "dbt",
+   "postings": 47
+  },
+  {
+   "a": "Java",
+   "b": "Microservices",
+   "postings": 47
+  },
+  {
+   "a": "Node.js",
+   "b": "PostgreSQL",
+   "postings": 47
   },
   {
    "a": "Docker",
    "b": "Go",
+   "postings": 46
+  },
+  {
+   "a": "Docker",
+   "b": "Microservices",
+   "postings": 46
+  },
+  {
+   "a": "Java",
+   "b": "LLMs",
+   "postings": 46
+  },
+  {
+   "a": "CI/CD",
+   "b": "Snowflake",
    "postings": 45
   },
   {
@@ -1584,43 +1606,28 @@
    "postings": 45
   },
   {
-   "a": "Go",
-   "b": "React",
-   "postings": 45
-  },
-  {
-   "a": "Java",
-   "b": "LLMs",
-   "postings": 45
-  },
-  {
-   "a": "Java",
-   "b": "Microservices",
-   "postings": 45
-  },
-  {
    "a": "Kafka",
    "b": "TypeScript",
    "postings": 45
   },
   {
-   "a": "Scala",
-   "b": "dbt",
+   "a": "PostgreSQL",
+   "b": "Redis",
    "postings": 45
   },
   {
-   "a": "TypeScript",
-   "b": "Vue",
+   "a": "REST APIs",
+   "b": "TypeScript",
    "postings": 45
-  },
-  {
-   "a": ".NET",
-   "b": "CI/CD",
-   "postings": 44
   },
   {
    "a": "Agile",
-   "b": "Microservices",
+   "b": "Terraform",
+   "postings": 44
+  },
+  {
+   "a": "Airflow",
+   "b": "Scala",
    "postings": 44
   },
   {
@@ -1629,8 +1636,8 @@
    "postings": 44
   },
   {
-   "a": "Docker",
-   "b": "Microservices",
+   "a": "Angular",
+   "b": "Spring",
    "postings": 44
   },
   {
@@ -1640,17 +1647,7 @@
   },
   {
    "a": "Kubernetes",
-   "b": "PyTorch",
-   "postings": 44
-  },
-  {
-   "a": "Node.js",
-   "b": "PostgreSQL",
-   "postings": 44
-  },
-  {
-   "a": "PostgreSQL",
-   "b": "Redis",
+   "b": "REST APIs",
    "postings": 44
   },
   {
@@ -1659,38 +1656,28 @@
    "postings": 44
   },
   {
-   "a": "REST APIs",
-   "b": "SQL",
+   "a": "TypeScript",
+   "b": "Vue",
    "postings": 44
   },
   {
-   "a": "REST APIs",
-   "b": "TypeScript",
-   "postings": 44
+   "a": ".NET",
+   "b": "CI/CD",
+   "postings": 43
   },
   {
-   "a": "Snowflake",
+   "a": "AWS",
    "b": "dbt",
-   "postings": 44
+   "postings": 43
   },
   {
    "a": "Agile",
-   "b": "Terraform",
+   "b": "Microservices",
    "postings": 43
   },
   {
-   "a": "Angular",
-   "b": "Spring",
-   "postings": 43
-  },
-  {
-   "a": "Azure",
-   "b": "TypeScript",
-   "postings": 43
-  },
-  {
-   "a": "CI/CD",
-   "b": "Snowflake",
+   "a": "Kubernetes",
+   "b": "Node.js",
    "postings": 43
   },
   {
@@ -1699,13 +1686,23 @@
    "postings": 43
   },
   {
+   "a": "Scala",
+   "b": "dbt",
+   "postings": 43
+  },
+  {
+   "a": "Snowflake",
+   "b": "dbt",
+   "postings": 43
+  },
+  {
    "a": "AWS",
    "b": "Spark",
    "postings": 42
   },
   {
-   "a": "C#",
-   "b": "CI/CD",
+   "a": "Azure",
+   "b": "TypeScript",
    "postings": 42
   },
   {
@@ -1719,13 +1716,8 @@
    "postings": 42
   },
   {
-   "a": "Git",
-   "b": "React",
-   "postings": 42
-  },
-  {
-   "a": "Kubernetes",
-   "b": "Node.js",
+   "a": "REST APIs",
+   "b": "SQL",
    "postings": 42
   },
   {
@@ -1734,23 +1726,28 @@
    "postings": 42
   },
   {
-   "a": "AWS",
-   "b": "PyTorch",
-   "postings": 41
-  },
-  {
    "a": "Agile",
    "b": "Testing",
    "postings": 41
   },
   {
-   "a": "Airflow",
-   "b": "Kubernetes",
+   "a": "C#",
+   "b": "CI/CD",
    "postings": 41
   },
   {
-   "a": "Android",
-   "b": "Scala",
+   "a": "Git",
+   "b": "React",
+   "postings": 41
+  },
+  {
+   "a": "Go",
+   "b": "React",
+   "postings": 41
+  },
+  {
+   "a": "Kubernetes",
+   "b": "PyTorch",
    "postings": 41
   },
   {
@@ -1764,18 +1761,23 @@
    "postings": 40
   },
   {
+   "a": "AWS",
+   "b": "PyTorch",
+   "postings": 40
+  },
+  {
    "a": "Agile",
    "b": "Kotlin",
    "postings": 40
   },
   {
-   "a": "Azure",
-   "b": "C#",
+   "a": "Android",
+   "b": "Scala",
    "postings": 40
   },
   {
-   "a": "C++",
-   "b": "Rust",
+   "a": "Azure",
+   "b": "Microservices",
    "postings": 40
   },
   {
@@ -1784,12 +1786,32 @@
    "postings": 40
   },
   {
+   "a": "Docker",
+   "b": "Node.js",
+   "postings": 40
+  },
+  {
    "a": "Elasticsearch",
    "b": "PostgreSQL",
    "postings": 40
   },
   {
+   "a": "FastAPI",
+   "b": "React",
+   "postings": 40
+  },
+  {
+   "a": "FastAPI",
+   "b": "TypeScript",
+   "postings": 40
+  },
+  {
    "a": "Git",
+   "b": "REST APIs",
+   "postings": 40
+  },
+  {
+   "a": "JavaScript",
    "b": "REST APIs",
    "postings": 40
   },
@@ -1799,28 +1821,18 @@
    "postings": 40
   },
   {
-   "a": "Airflow",
-   "b": "Machine Learning",
+   "a": "Angular",
+   "b": "React",
    "postings": 39
   },
   {
    "a": "Azure",
-   "b": "Microservices",
+   "b": "C#",
    "postings": 39
   },
   {
    "a": "Azure",
    "b": "Snowflake",
-   "postings": 39
-  },
-  {
-   "a": "C++",
-   "b": "Machine Learning",
-   "postings": 39
-  },
-  {
-   "a": "CI/CD",
-   "b": "FastAPI",
    "postings": 39
   },
   {
@@ -1829,13 +1841,8 @@
    "postings": 39
   },
   {
-   "a": "Docker",
-   "b": "Node.js",
-   "postings": 39
-  },
-  {
    "a": "FastAPI",
-   "b": "TypeScript",
+   "b": "Scala",
    "postings": 39
   },
   {
@@ -1844,38 +1851,43 @@
    "postings": 39
   },
   {
-   "a": "JavaScript",
-   "b": "REST APIs",
+   "a": "Kubernetes",
+   "b": "Spring",
    "postings": 39
   },
   {
-   "a": "Linux",
-   "b": "PostgreSQL",
+   "a": "React",
+   "b": "Terraform",
    "postings": 39
   },
   {
-   "a": "Angular",
-   "b": "React",
+   "a": "Agile",
+   "b": "Machine Learning",
    "postings": 38
   },
   {
-   "a": "FastAPI",
-   "b": "React",
+   "a": "C++",
+   "b": "Machine Learning",
+   "postings": 38
+  },
+  {
+   "a": "CI/CD",
+   "b": "FastAPI",
    "postings": 38
   },
   {
    "a": "GCP",
-   "b": "Snowflake",
+   "b": "Linux",
    "postings": 38
   },
   {
-   "a": "Git",
-   "b": "PostgreSQL",
+   "a": "LLMs",
+   "b": "Rails",
    "postings": 38
   },
   {
-   "a": "Kubernetes",
-   "b": "Spring",
+   "a": "REST APIs",
+   "b": "React",
    "postings": 38
   },
   {
@@ -1884,18 +1896,28 @@
    "postings": 38
   },
   {
-   "a": ".NET",
-   "b": "Agile",
-   "postings": 37
-  },
-  {
-   "a": "AWS",
-   "b": "Rust",
-   "postings": 37
-  },
-  {
    "a": "Agile",
+   "b": "Linux",
+   "postings": 37
+  },
+  {
+   "a": "Airflow",
+   "b": "Kubernetes",
+   "postings": 37
+  },
+  {
+   "a": "Airflow",
    "b": "Machine Learning",
+   "postings": 37
+  },
+  {
+   "a": "Angular",
+   "b": "Docker",
+   "postings": 37
+  },
+  {
+   "a": "Azure",
+   "b": "REST APIs",
    "postings": 37
   },
   {
@@ -1904,13 +1926,23 @@
    "postings": 37
   },
   {
-   "a": "CI/CD",
-   "b": "dbt",
+   "a": "Docker",
+   "b": "JavaScript",
    "postings": 37
   },
   {
-   "a": "FastAPI",
-   "b": "Scala",
+   "a": "GCP",
+   "b": "Microservices",
+   "postings": 37
+  },
+  {
+   "a": "GCP",
+   "b": "Snowflake",
+   "postings": 37
+  },
+  {
+   "a": "Git",
+   "b": "PostgreSQL",
    "postings": 37
   },
   {
@@ -1919,38 +1951,43 @@
    "postings": 37
   },
   {
-   "a": "Kotlin",
-   "b": "Python",
+   "a": "Kafka",
+   "b": "LLMs",
    "postings": 37
   },
   {
-   "a": "Redis",
-   "b": "Scala",
+   "a": "Kafka",
+   "b": "Microservices",
    "postings": 37
   },
   {
-   "a": "Scala",
-   "b": "TensorFlow",
+   "a": "Linux",
+   "b": "PostgreSQL",
    "postings": 37
   },
   {
-   "a": "Airflow",
-   "b": "Docker",
+   "a": "MySQL",
+   "b": "PostgreSQL",
+   "postings": 37
+  },
+  {
+   "a": ".NET",
+   "b": "Agile",
    "postings": 36
   },
   {
-   "a": "Airflow",
-   "b": "GCP",
-   "postings": 36
-  },
-  {
-   "a": "Angular",
-   "b": "Docker",
+   "a": "AWS",
+   "b": "Rust",
    "postings": 36
   },
   {
    "a": "Azure",
-   "b": "REST APIs",
+   "b": "PostgreSQL",
+   "postings": 36
+  },
+  {
+   "a": "C++",
+   "b": "Rust",
    "postings": 36
   },
   {
@@ -1959,33 +1996,13 @@
    "postings": 36
   },
   {
-   "a": "Docker",
-   "b": "JavaScript",
-   "postings": 36
-  },
-  {
    "a": "Elasticsearch",
    "b": "Python",
    "postings": 36
   },
   {
-   "a": "GCP",
-   "b": "Kafka",
-   "postings": 36
-  },
-  {
-   "a": "GCP",
-   "b": "Microservices",
-   "postings": 36
-  },
-  {
-   "a": "Go",
-   "b": "Kafka",
-   "postings": 36
-  },
-  {
-   "a": "Go",
-   "b": "Rust",
+   "a": "FastAPI",
+   "b": "PostgreSQL",
    "postings": 36
   },
   {
@@ -1995,22 +2012,7 @@
   },
   {
    "a": "Kafka",
-   "b": "LLMs",
-   "postings": 36
-  },
-  {
-   "a": "LLMs",
-   "b": "Rails",
-   "postings": 36
-  },
-  {
-   "a": "MySQL",
-   "b": "PostgreSQL",
-   "postings": 36
-  },
-  {
-   "a": "REST APIs",
-   "b": "React",
+   "b": "Spring",
    "postings": 36
   },
   {
@@ -2019,28 +2021,38 @@
    "postings": 36
   },
   {
+   "a": "Redis",
+   "b": "Scala",
+   "postings": 36
+  },
+  {
+   "a": "Scala",
+   "b": "TensorFlow",
+   "postings": 36
+  },
+  {
    "a": "Scala",
    "b": "iOS",
    "postings": 36
   },
   {
-   "a": "Agile",
-   "b": "Angular",
+   "a": "AWS",
+   "b": "JavaScript",
    "postings": 35
   },
   {
-   "a": "Agile",
-   "b": "C#",
+   "a": "Azure",
+   "b": "React",
    "postings": 35
   },
   {
-   "a": "Agile",
-   "b": "Linux",
+   "a": "CI/CD",
+   "b": "dbt",
    "postings": 35
   },
   {
-   "a": "FastAPI",
-   "b": "PostgreSQL",
+   "a": "Docker",
+   "b": "Spring",
    "postings": 35
   },
   {
@@ -2054,28 +2066,18 @@
    "postings": 35
   },
   {
-   "a": "LLMs",
-   "b": "Linux",
+   "a": "Kotlin",
+   "b": "Python",
    "postings": 35
   },
   {
-   "a": "React",
-   "b": "Terraform",
-   "postings": 35
-  },
-  {
-   "a": "AWS",
-   "b": "JavaScript",
+   "a": "Agile",
+   "b": "Angular",
    "postings": 34
   },
   {
-   "a": "Airflow",
-   "b": "Kafka",
-   "postings": 34
-  },
-  {
-   "a": "Airflow",
-   "b": "Terraform",
+   "a": "Agile",
+   "b": "C#",
    "postings": 34
   },
   {
@@ -2085,7 +2087,7 @@
   },
   {
    "a": "Azure",
-   "b": "PostgreSQL",
+   "b": "Go",
    "postings": 34
   },
   {
@@ -2100,17 +2102,12 @@
   },
   {
    "a": "GCP",
-   "b": "Linux",
+   "b": "Kafka",
    "postings": 34
   },
   {
-   "a": "Git",
-   "b": "Testing",
-   "postings": 34
-  },
-  {
-   "a": "GraphQL",
-   "b": "Scala",
+   "a": "Go",
+   "b": "Kafka",
    "postings": 34
   },
   {
@@ -2124,18 +2121,8 @@
    "postings": 34
   },
   {
-   "a": "Kubernetes",
-   "b": "Redis",
-   "postings": 34
-  },
-  {
-   "a": "Machine Learning",
-   "b": "Terraform",
-   "postings": 34
-  },
-  {
-   "a": "PyTorch",
-   "b": "SQL",
+   "a": "LLMs",
+   "b": "Linux",
    "postings": 34
   },
   {
@@ -2144,38 +2131,43 @@
    "postings": 33
   },
   {
-   "a": "Azure",
-   "b": "React",
+   "a": "Airflow",
+   "b": "Docker",
    "postings": 33
   },
   {
-   "a": "Docker",
-   "b": "Spring",
+   "a": "C#",
+   "b": "SQL",
    "postings": 33
   },
   {
-   "a": "Kafka",
-   "b": "Microservices",
+   "a": "GCP",
+   "b": "Node.js",
    "postings": 33
   },
   {
-   "a": "Kafka",
-   "b": "Spring",
+   "a": "Git",
+   "b": "Testing",
    "postings": 33
   },
   {
-   "a": "Kotlin",
-   "b": "Kubernetes",
+   "a": "Go",
+   "b": "Rust",
    "postings": 33
   },
   {
-   "a": "LLMs",
-   "b": "Snowflake",
+   "a": "JavaScript",
+   "b": "Testing",
    "postings": 33
   },
   {
-   "a": "Machine Learning",
-   "b": "React",
+   "a": "Kubernetes",
+   "b": "Redis",
+   "postings": 33
+  },
+  {
+   "a": "Microservices",
+   "b": "PostgreSQL",
    "postings": 33
   },
   {
@@ -2189,6 +2181,16 @@
    "postings": 33
   },
   {
+   "a": "PyTorch",
+   "b": "SQL",
+   "postings": 33
+  },
+  {
+   "a": "React",
+   "b": "Spring",
+   "postings": 33
+  },
+  {
    "a": "SQL",
    "b": "TensorFlow",
    "postings": 33
@@ -2199,6 +2201,11 @@
    "postings": 33
   },
   {
+   "a": "AWS",
+   "b": "Angular",
+   "postings": 32
+  },
+  {
    "a": "Agile",
    "b": "REST APIs",
    "postings": 32
@@ -2206,11 +2213,6 @@
   {
    "a": "Airflow",
    "b": "Git",
-   "postings": 32
-  },
-  {
-   "a": "Airflow",
-   "b": "LLMs",
    "postings": 32
   },
   {
@@ -2219,18 +2221,13 @@
    "postings": 32
   },
   {
-   "a": "C#",
-   "b": "SQL",
+   "a": "Docker",
+   "b": "Testing",
    "postings": 32
   },
   {
-   "a": "GCP",
-   "b": "Node.js",
-   "postings": 32
-  },
-  {
-   "a": "Java",
-   "b": "Machine Learning",
+   "a": "GraphQL",
+   "b": "Scala",
    "postings": 32
   },
   {
@@ -2240,12 +2237,12 @@
   },
   {
    "a": "JavaScript",
-   "b": "Testing",
+   "b": "Kubernetes",
    "postings": 32
   },
   {
-   "a": "Kafka",
-   "b": "Machine Learning",
+   "a": "JavaScript",
+   "b": "PostgreSQL",
    "postings": 32
   },
   {
@@ -2254,38 +2251,53 @@
    "postings": 32
   },
   {
-   "a": "Microservices",
-   "b": "PostgreSQL",
+   "a": "LLMs",
+   "b": "Snowflake",
    "postings": 32
   },
   {
-   "a": "Next.js",
-   "b": "Scala",
+   "a": "Machine Learning",
+   "b": "React",
+   "postings": 32
+  },
+  {
+   "a": "Machine Learning",
+   "b": "Terraform",
+   "postings": 32
+  },
+  {
+   "a": "PostgreSQL",
+   "b": "REST APIs",
+   "postings": 32
+  },
+  {
+   "a": "Python",
+   "b": "Redis",
+   "postings": 32
+  },
+  {
+   "a": "Python",
+   "b": "Tableau",
    "postings": 32
   },
   {
    "a": "AWS",
-   "b": "Angular",
+   "b": "Spring",
    "postings": 31
   },
   {
-   "a": "C#",
-   "b": "Java",
+   "a": "Agile",
+   "b": "C++",
+   "postings": 31
+  },
+  {
+   "a": "Airflow",
+   "b": "GCP",
    "postings": 31
   },
   {
    "a": "C#",
    "b": "Scala",
-   "postings": 31
-  },
-  {
-   "a": "C++",
-   "b": "Docker",
-   "postings": 31
-  },
-  {
-   "a": "Docker",
-   "b": "Testing",
    "postings": 31
   },
   {
@@ -2295,12 +2307,7 @@
   },
   {
    "a": "Kotlin",
-   "b": "PostgreSQL",
-   "postings": 31
-  },
-  {
-   "a": "Kotlin",
-   "b": "iOS",
+   "b": "Kubernetes",
    "postings": 31
   },
   {
@@ -2309,43 +2316,48 @@
    "postings": 31
   },
   {
-   "a": "PostgreSQL",
+   "a": "Microservices",
    "b": "REST APIs",
    "postings": 31
   },
   {
-   "a": "Python",
-   "b": "Redis",
+   "a": "Microservices",
+   "b": "React",
    "postings": 31
   },
   {
-   "a": "React",
-   "b": "Spring",
+   "a": "Microservices",
+   "b": "SQL",
    "postings": 31
   },
   {
-   "a": "Ruby",
+   "a": "Next.js",
    "b": "Scala",
    "postings": 31
   },
   {
-   "a": ".NET",
-   "b": "Python",
+   "a": "Airflow",
+   "b": "Kafka",
    "postings": 30
   },
   {
-   "a": "AWS",
-   "b": "Kotlin",
+   "a": "Airflow",
+   "b": "Terraform",
    "postings": 30
   },
   {
-   "a": "Azure",
-   "b": "Go",
+   "a": "C#",
+   "b": "Java",
    "postings": 30
   },
   {
-   "a": "Azure",
-   "b": "Power BI",
+   "a": "C++",
+   "b": "Docker",
+   "postings": 30
+  },
+  {
+   "a": "FastAPI",
+   "b": "LLMs",
    "postings": 30
   },
   {
@@ -2365,22 +2377,27 @@
   },
   {
    "a": "Java",
-   "b": "Testing",
-   "postings": 30
-  },
-  {
-   "a": "Linux",
    "b": "Machine Learning",
    "postings": 30
   },
   {
-   "a": "Microservices",
-   "b": "REST APIs",
+   "a": "Kotlin",
+   "b": "PostgreSQL",
    "postings": 30
   },
   {
-   "a": "Microservices",
-   "b": "React",
+   "a": "Kotlin",
+   "b": "iOS",
+   "postings": 30
+  },
+  {
+   "a": "Kubernetes",
+   "b": "MongoDB",
+   "postings": 30
+  },
+  {
+   "a": "MySQL",
+   "b": "Python",
    "postings": 30
   },
   {
@@ -2389,33 +2406,28 @@
    "postings": 30
   },
   {
-   "a": "Scala",
-   "b": "Vue",
+   "a": "PostgreSQL",
+   "b": "Spring",
    "postings": 30
   },
   {
-   "a": "Swift",
-   "b": "iOS",
+   "a": "Ruby",
+   "b": "Scala",
    "postings": 30
   },
   {
    "a": ".NET",
-   "b": "SQL",
+   "b": "Python",
    "postings": 29
   },
   {
-   "a": "AWS",
-   "b": "C++",
+   "a": "Airflow",
+   "b": "LLMs",
    "postings": 29
   },
   {
-   "a": "Agile",
-   "b": "C++",
-   "postings": 29
-  },
-  {
-   "a": "Angular",
-   "b": "SQL",
+   "a": "Azure",
+   "b": "Kafka",
    "postings": 29
   },
   {
@@ -2444,38 +2456,18 @@
    "postings": 29
   },
   {
-   "a": "JavaScript",
-   "b": "Kubernetes",
+   "a": "Git",
+   "b": "dbt",
    "postings": 29
   },
   {
-   "a": "JavaScript",
-   "b": "PostgreSQL",
-   "postings": 29
-  },
-  {
-   "a": "Kotlin",
-   "b": "React",
+   "a": "Java",
+   "b": "Testing",
    "postings": 29
   },
   {
    "a": "Linux",
-   "b": "TypeScript",
-   "postings": 29
-  },
-  {
-   "a": "Microservices",
-   "b": "SQL",
-   "postings": 29
-  },
-  {
-   "a": "MySQL",
-   "b": "Python",
-   "postings": 29
-  },
-  {
-   "a": "Next.js",
-   "b": "Python",
+   "b": "Machine Learning",
    "postings": 29
   },
   {
@@ -2484,13 +2476,8 @@
    "postings": 29
   },
   {
-   "a": "PostgreSQL",
-   "b": "Spring",
-   "postings": 29
-  },
-  {
-   "a": "Python",
-   "b": "Tableau",
+   "a": "Node.js",
+   "b": "Terraform",
    "postings": 29
   },
   {
@@ -2499,8 +2486,23 @@
    "postings": 29
   },
   {
+   "a": "Scala",
+   "b": "Vue",
+   "postings": 29
+  },
+  {
+   "a": "Swift",
+   "b": "iOS",
+   "postings": 29
+  },
+  {
+   "a": ".NET",
+   "b": "SQL",
+   "postings": 28
+  },
+  {
    "a": "AWS",
-   "b": "Spring",
+   "b": "Kotlin",
    "postings": 28
   },
   {
@@ -2510,22 +2512,17 @@
   },
   {
    "a": "Airflow",
-   "b": "Azure",
-   "postings": 28
-  },
-  {
-   "a": "Airflow",
    "b": "Spark",
    "postings": 28
   },
   {
    "a": "Angular",
-   "b": "Azure",
+   "b": "SQL",
    "postings": 28
   },
   {
    "a": "Azure",
-   "b": "Kafka",
+   "b": "Power BI",
    "postings": 28
   },
   {
@@ -2534,18 +2531,18 @@
    "postings": 28
   },
   {
+   "a": "C++",
+   "b": "Git",
+   "postings": 28
+  },
+  {
    "a": "CI/CD",
    "b": "MongoDB",
    "postings": 28
   },
   {
    "a": "CI/CD",
-   "b": "Redis",
-   "postings": 28
-  },
-  {
-   "a": "Django",
-   "b": "Python",
+   "b": "MySQL",
    "postings": 28
   },
   {
@@ -2554,28 +2551,18 @@
    "postings": 28
   },
   {
-   "a": "FastAPI",
-   "b": "LLMs",
+   "a": "Kafka",
+   "b": "Machine Learning",
    "postings": 28
   },
   {
-   "a": "Git",
-   "b": "dbt",
+   "a": "Kotlin",
+   "b": "React",
    "postings": 28
   },
   {
-   "a": "JavaScript",
-   "b": "Node.js",
-   "postings": 28
-  },
-  {
-   "a": "Kubernetes",
-   "b": "MongoDB",
-   "postings": 28
-  },
-  {
-   "a": "LLMs",
-   "b": "Next.js",
+   "a": "Linux",
+   "b": "TypeScript",
    "postings": 28
   },
   {
@@ -2584,8 +2571,18 @@
    "postings": 28
   },
   {
-   "a": ".NET",
-   "b": "Kubernetes",
+   "a": "Next.js",
+   "b": "Python",
+   "postings": 28
+  },
+  {
+   "a": "AWS",
+   "b": "C++",
+   "postings": 27
+  },
+  {
+   "a": "AWS",
+   "b": "MySQL",
    "postings": 27
   },
   {
@@ -2594,28 +2591,28 @@
    "postings": 27
   },
   {
-   "a": "C++",
-   "b": "Go",
+   "a": "Airflow",
+   "b": "Azure",
    "postings": 27
   },
   {
-   "a": "CI/CD",
-   "b": "MySQL",
+   "a": "Angular",
+   "b": "Azure",
    "postings": 27
   },
   {
-   "a": "CI/CD",
-   "b": "Vue",
+   "a": "Django",
+   "b": "Python",
    "postings": 27
   },
   {
-   "a": "CI/CD",
-   "b": "iOS",
+   "a": "JavaScript",
+   "b": "Next.js",
    "postings": 27
   },
   {
-   "a": "Go",
-   "b": "SQL",
+   "a": "JavaScript",
+   "b": "Node.js",
    "postings": 27
   },
   {
@@ -2629,14 +2626,29 @@
    "postings": 27
   },
   {
-   "a": "Kubernetes",
-   "b": "Vue",
+   "a": "LLMs",
+   "b": "Next.js",
    "postings": 27
   },
   {
-   "a": "Linux",
-   "b": "Rust",
+   "a": "Microservices",
+   "b": "Terraform",
    "postings": 27
+  },
+  {
+   "a": "MongoDB",
+   "b": "PostgreSQL",
+   "postings": 27
+  },
+  {
+   "a": "REST APIs",
+   "b": "Terraform",
+   "postings": 27
+  },
+  {
+   "a": ".NET",
+   "b": "Kubernetes",
+   "postings": 26
   },
   {
    "a": "AWS",
@@ -2649,23 +2661,28 @@
    "postings": 26
   },
   {
-   "a": "AWS",
-   "b": "MySQL",
-   "postings": 26
-  },
-  {
-   "a": "Airflow",
-   "b": "Snowflake",
+   "a": "C++",
+   "b": "Go",
    "postings": 26
   },
   {
    "a": "C++",
-   "b": "Git",
+   "b": "Kubernetes",
    "postings": 26
   },
   {
-   "a": "GCP",
-   "b": "dbt",
+   "a": "C++",
+   "b": "PyTorch",
+   "postings": 26
+  },
+  {
+   "a": "CI/CD",
+   "b": "Vue",
+   "postings": 26
+  },
+  {
+   "a": "CI/CD",
+   "b": "iOS",
    "postings": 26
   },
   {
@@ -2675,17 +2692,7 @@
   },
   {
    "a": "Go",
-   "b": "Machine Learning",
-   "postings": 26
-  },
-  {
-   "a": "Java",
-   "b": "Linux",
-   "postings": 26
-  },
-  {
-   "a": "JavaScript",
-   "b": "Next.js",
+   "b": "JavaScript",
    "postings": 26
   },
   {
@@ -2694,28 +2701,18 @@
    "postings": 26
   },
   {
-   "a": "Kotlin",
-   "b": "SQL",
+   "a": "Kubernetes",
+   "b": "Testing",
    "postings": 26
   },
   {
-   "a": "Linux",
-   "b": "SQL",
+   "a": "Kubernetes",
+   "b": "Vue",
    "postings": 26
   },
   {
-   "a": "Microservices",
-   "b": "Terraform",
-   "postings": 26
-  },
-  {
-   "a": "MongoDB",
-   "b": "PostgreSQL",
-   "postings": 26
-  },
-  {
-   "a": "Node.js",
-   "b": "Terraform",
+   "a": "LLMs",
+   "b": "Microservices",
    "postings": 26
   },
   {
@@ -2724,38 +2721,13 @@
    "postings": 26
   },
   {
-   "a": "Pandas",
-   "b": "SQL",
-   "postings": 26
-  },
-  {
-   "a": "Power BI",
-   "b": "Scala",
-   "postings": 26
-  },
-  {
-   "a": "REST APIs",
-   "b": "Terraform",
-   "postings": 26
-  },
-  {
-   "a": ".NET",
-   "b": "Scala",
+   "a": "Airflow",
+   "b": "Snowflake",
    "postings": 25
   },
   {
-   "a": "AWS",
-   "b": "Redis",
-   "postings": 25
-  },
-  {
-   "a": "C++",
-   "b": "Kubernetes",
-   "postings": 25
-  },
-  {
-   "a": "C++",
-   "b": "PyTorch",
+   "a": "Angular",
+   "b": "Python",
    "postings": 25
   },
   {
@@ -2765,17 +2737,17 @@
   },
   {
    "a": "CI/CD",
-   "b": "GraphQL",
-   "postings": 25
-  },
-  {
-   "a": "CI/CD",
    "b": "PHP",
    "postings": 25
   },
   {
-   "a": "Docker",
-   "b": "Next.js",
+   "a": "CI/CD",
+   "b": "Redis",
+   "postings": 25
+  },
+  {
+   "a": "Go",
+   "b": "Machine Learning",
    "postings": 25
   },
   {
@@ -2784,23 +2756,28 @@
    "postings": 25
   },
   {
-   "a": "Kubernetes",
-   "b": "Testing",
-   "postings": 25
-  },
-  {
-   "a": "LLMs",
-   "b": "Microservices",
+   "a": "Machine Learning",
+   "b": "Pandas",
    "postings": 25
   },
   {
    "a": "Microservices",
-   "b": "TypeScript",
+   "b": "Spring",
    "postings": 25
   },
   {
    "a": "Pandas",
+   "b": "SQL",
+   "postings": 25
+  },
+  {
+   "a": "Power BI",
    "b": "Scala",
+   "postings": 25
+  },
+  {
+   "a": "Scala",
+   "b": "Tableau",
    "postings": 25
   },
   {
@@ -2809,9 +2786,14 @@
    "postings": 25
   },
   {
-   "a": "Terraform",
-   "b": "dbt",
-   "postings": 25
+   "a": ".NET",
+   "b": "Scala",
+   "postings": 24
+  },
+  {
+   "a": "AWS",
+   "b": "Redis",
+   "postings": 24
   },
   {
    "a": "AWS",
@@ -2819,13 +2801,23 @@
    "postings": 24
   },
   {
-   "a": "Angular",
-   "b": "Python",
+   "a": "C#",
+   "b": "Git",
    "postings": 24
   },
   {
-   "a": "C#",
-   "b": "Git",
+   "a": "CI/CD",
+   "b": "GraphQL",
+   "postings": 24
+  },
+  {
+   "a": "Docker",
+   "b": "MySQL",
+   "postings": 24
+  },
+  {
+   "a": "Docker",
+   "b": "Next.js",
    "postings": 24
   },
   {
@@ -2839,8 +2831,38 @@
    "postings": 24
   },
   {
+   "a": "Git",
+   "b": "Spring",
+   "postings": 24
+  },
+  {
    "a": "Go",
-   "b": "JavaScript",
+   "b": "SQL",
+   "postings": 24
+  },
+  {
+   "a": "GraphQL",
+   "b": "PostgreSQL",
+   "postings": 24
+  },
+  {
+   "a": "Kafka",
+   "b": "Snowflake",
+   "postings": 24
+  },
+  {
+   "a": "Kotlin",
+   "b": "SQL",
+   "postings": 24
+  },
+  {
+   "a": "Linux",
+   "b": "Rust",
+   "postings": 24
+  },
+  {
+   "a": "Linux",
+   "b": "SQL",
    "postings": 24
   },
   {
@@ -2850,27 +2872,32 @@
   },
   {
    "a": "Microservices",
-   "b": "Spring",
+   "b": "TypeScript",
    "postings": 24
   },
   {
-   "a": "SQL",
-   "b": "Testing",
+   "a": "MongoDB",
+   "b": "Scala",
    "postings": 24
   },
   {
-   "a": "Scala",
-   "b": "Tableau",
+   "a": "Pandas",
+   "b": "Scala",
    "postings": 24
   },
   {
-   "a": "AWS",
-   "b": "GraphQL",
-   "postings": 23
+   "a": "Redis",
+   "b": "TypeScript",
+   "postings": 24
+  },
+  {
+   "a": "Terraform",
+   "b": "dbt",
+   "postings": 24
   },
   {
    "a": "Agile",
-   "b": "Spring",
+   "b": "Go",
    "postings": 23
   },
   {
@@ -2881,21 +2908,6 @@
   {
    "a": "C#",
    "b": "C++",
-   "postings": 23
-  },
-  {
-   "a": "C#",
-   "b": "JavaScript",
-   "postings": 23
-  },
-  {
-   "a": "CI/CD",
-   "b": "Rust",
-   "postings": 23
-  },
-  {
-   "a": "Docker",
-   "b": "MySQL",
    "postings": 23
   },
   {
@@ -2914,13 +2926,13 @@
    "postings": 23
   },
   {
-   "a": "Git",
-   "b": "Spring",
+   "a": "GCP",
+   "b": "dbt",
    "postings": 23
   },
   {
-   "a": "GraphQL",
-   "b": "PostgreSQL",
+   "a": "Java",
+   "b": "Linux",
    "postings": 23
   },
   {
@@ -2929,13 +2941,18 @@
    "postings": 23
   },
   {
-   "a": "Kafka",
-   "b": "Snowflake",
+   "a": "Kubernetes",
+   "b": "Rust",
    "postings": 23
   },
   {
-   "a": "Kubernetes",
-   "b": "Rust",
+   "a": "MongoDB",
+   "b": "TypeScript",
+   "postings": 23
+  },
+  {
+   "a": "Python",
+   "b": "Ruby",
    "postings": 23
   },
   {
@@ -2944,13 +2961,13 @@
    "postings": 23
   },
   {
-   "a": "Redis",
-   "b": "TypeScript",
+   "a": "SQL",
+   "b": "Testing",
    "postings": 23
   },
   {
-   "a": ".NET",
-   "b": "Java",
+   "a": "AWS",
+   "b": "MongoDB",
    "postings": 22
   },
   {
@@ -2959,8 +2976,8 @@
    "postings": 22
   },
   {
-   "a": "Android",
-   "b": "Swift",
+   "a": "Agile",
+   "b": "Spring",
    "postings": 22
   },
   {
@@ -2969,8 +2986,13 @@
    "postings": 22
   },
   {
-   "a": "C++",
+   "a": "C#",
    "b": "JavaScript",
+   "postings": 22
+  },
+  {
+   "a": "CI/CD",
+   "b": "Rust",
    "postings": 22
   },
   {
@@ -2985,12 +3007,12 @@
   },
   {
    "a": "Go",
-   "b": "Kotlin",
+   "b": "Microservices",
    "postings": 22
   },
   {
-   "a": "Kotlin",
-   "b": "LLMs",
+   "a": "JavaScript",
+   "b": "Linux",
    "postings": 22
   },
   {
@@ -3004,13 +3026,13 @@
    "postings": 22
   },
   {
-   "a": "Machine Learning",
-   "b": "Pandas",
+   "a": "MongoDB",
+   "b": "Python",
    "postings": 22
   },
   {
-   "a": "MongoDB",
-   "b": "TypeScript",
+   "a": "Next.js",
+   "b": "PostgreSQL",
    "postings": 22
   },
   {
@@ -3020,7 +3042,12 @@
   },
   {
    "a": "Python",
-   "b": "Ruby",
+   "b": "Spring",
+   "postings": 22
+  },
+  {
+   "a": "Rails",
+   "b": "Scala",
    "postings": 22
   },
   {
@@ -3029,23 +3056,33 @@
    "postings": 22
   },
   {
-   "a": ".NET",
-   "b": "AWS",
-   "postings": 21
+   "a": "Snowflake",
+   "b": "Terraform",
+   "postings": 22
   },
   {
    "a": "AWS",
-   "b": "Next.js",
-   "postings": 21
-  },
-  {
-   "a": "AWS",
-   "b": "Pandas",
+   "b": "GraphQL",
    "postings": 21
   },
   {
    "a": "AWS",
    "b": "iOS",
+   "postings": 21
+  },
+  {
+   "a": "Agile",
+   "b": "CSS",
+   "postings": 21
+  },
+  {
+   "a": "Android",
+   "b": "Swift",
+   "postings": 21
+  },
+  {
+   "a": "Android",
+   "b": "TypeScript",
    "postings": 21
   },
   {
@@ -3060,7 +3097,22 @@
   },
   {
    "a": "Angular",
+   "b": "PostgreSQL",
+   "postings": 21
+  },
+  {
+   "a": "Angular",
    "b": "Vue",
+   "postings": 21
+  },
+  {
+   "a": "C++",
+   "b": "JavaScript",
+   "postings": 21
+  },
+  {
+   "a": "C++",
+   "b": "TypeScript",
    "postings": 21
   },
   {
@@ -3069,13 +3121,8 @@
    "postings": 21
   },
   {
-   "a": "Docker",
+   "a": "Go",
    "b": "Kotlin",
-   "postings": 21
-  },
-  {
-   "a": "Git",
-   "b": "Go",
    "postings": 21
   },
   {
@@ -3084,28 +3131,18 @@
    "postings": 21
   },
   {
-   "a": "JavaScript",
-   "b": "Vue",
+   "a": "Java",
+   "b": "MongoDB",
    "postings": 21
   },
   {
-   "a": "Kafka",
-   "b": "Kotlin",
+   "a": "Kotlin",
+   "b": "LLMs",
    "postings": 21
   },
   {
-   "a": "Machine Learning",
-   "b": "dbt",
-   "postings": 21
-  },
-  {
-   "a": "MongoDB",
-   "b": "Scala",
-   "postings": 21
-  },
-  {
-   "a": "Next.js",
-   "b": "PostgreSQL",
+   "a": "MySQL",
+   "b": "React",
    "postings": 21
   },
   {
@@ -3114,13 +3151,23 @@
    "postings": 21
   },
   {
-   "a": "Rails",
-   "b": "Scala",
+   "a": "PostgreSQL",
+   "b": "Snowflake",
+   "postings": 21
+  },
+  {
+   "a": "REST APIs",
+   "b": "Spring",
+   "postings": 21
+  },
+  {
+   "a": "Scala",
+   "b": "Spring",
    "postings": 21
   },
   {
    "a": "Snowflake",
-   "b": "Terraform",
+   "b": "Spark",
    "postings": 21
   },
   {
@@ -3129,32 +3176,17 @@
    "postings": 21
   },
   {
-   "a": "Agile",
-   "b": "CSS",
+   "a": ".NET",
+   "b": "Java",
    "postings": 20
   },
   {
-   "a": "Agile",
-   "b": "Go",
+   "a": "AWS",
+   "b": "Pandas",
    "postings": 20
   },
   {
    "a": "Airflow",
-   "b": "PostgreSQL",
-   "postings": 20
-  },
-  {
-   "a": "Android",
-   "b": "TypeScript",
-   "postings": 20
-  },
-  {
-   "a": "Angular",
-   "b": "Kotlin",
-   "postings": 20
-  },
-  {
-   "a": "Angular",
    "b": "PostgreSQL",
    "postings": 20
   },
@@ -3169,18 +3201,23 @@
    "postings": 20
   },
   {
+   "a": "CSS",
+   "b": "PostgreSQL",
+   "postings": 20
+  },
+  {
+   "a": "Docker",
+   "b": "Kotlin",
+   "postings": 20
+  },
+  {
    "a": "Elasticsearch",
    "b": "Redis",
    "postings": 20
   },
   {
-   "a": "Go",
-   "b": "Microservices",
-   "postings": 20
-  },
-  {
-   "a": "Go",
-   "b": "Ruby",
+   "a": "Git",
+   "b": "Go",
    "postings": 20
   },
   {
@@ -3189,38 +3226,43 @@
    "postings": 20
   },
   {
-   "a": "MySQL",
-   "b": "React",
+   "a": "JavaScript",
+   "b": "Vue",
    "postings": 20
   },
   {
-   "a": "PostgreSQL",
+   "a": "Kafka",
+   "b": "Redis",
+   "postings": 20
+  },
+  {
+   "a": "Machine Learning",
    "b": "Snowflake",
    "postings": 20
   },
   {
-   "a": "REST APIs",
-   "b": "Spring",
+   "a": "Machine Learning",
+   "b": "dbt",
    "postings": 20
   },
   {
-   "a": "Ruby",
-   "b": "TypeScript",
+   "a": "Python",
+   "b": "Rails",
    "postings": 20
   },
   {
-   "a": "Scala",
-   "b": "Spring",
+   "a": "Python",
+   "b": "iOS",
    "postings": 20
   },
   {
-   "a": "Snowflake",
-   "b": "Spark",
+   "a": "TypeScript",
+   "b": "iOS",
    "postings": 20
   },
   {
    "a": ".NET",
-   "b": "Docker",
+   "b": "AWS",
    "postings": 19
   },
   {
@@ -3230,7 +3272,7 @@
   },
   {
    "a": "AWS",
-   "b": "MongoDB",
+   "b": "Next.js",
    "postings": 19
   },
   {
@@ -3239,8 +3281,28 @@
    "postings": 19
   },
   {
+   "a": "Agile",
+   "b": "Android",
+   "postings": 19
+  },
+  {
+   "a": "Android",
+   "b": "Python",
+   "postings": 19
+  },
+  {
+   "a": "Angular",
+   "b": "Kafka",
+   "postings": 19
+  },
+  {
    "a": "Angular",
    "b": "Scala",
+   "postings": 19
+  },
+  {
+   "a": "Azure",
+   "b": "JavaScript",
    "postings": 19
   },
   {
@@ -3249,23 +3311,8 @@
    "postings": 19
   },
   {
-   "a": "C++",
-   "b": "TypeScript",
-   "postings": 19
-  },
-  {
    "a": "CI/CD",
    "b": "PyTorch",
-   "postings": 19
-  },
-  {
-   "a": "Docker",
-   "b": "Redis",
-   "postings": 19
-  },
-  {
-   "a": "Docker",
-   "b": "Vue",
    "postings": 19
   },
   {
@@ -3274,13 +3321,18 @@
    "postings": 19
   },
   {
+   "a": "GCP",
+   "b": "TensorFlow",
+   "postings": 19
+  },
+  {
    "a": "Git",
    "b": "Snowflake",
    "postings": 19
   },
   {
-   "a": "Java",
-   "b": "MongoDB",
+   "a": "Go",
+   "b": "Ruby",
    "postings": 19
   },
   {
@@ -3289,18 +3341,8 @@
    "postings": 19
   },
   {
-   "a": "JavaScript",
-   "b": "Linux",
-   "postings": 19
-  },
-  {
    "a": "Kafka",
-   "b": "Redis",
-   "postings": 19
-  },
-  {
-   "a": "LLMs",
-   "b": "Rust",
+   "b": "Kotlin",
    "postings": 19
   },
   {
@@ -3314,62 +3356,32 @@
    "postings": 19
   },
   {
-   "a": "PostgreSQL",
-   "b": "Vue",
-   "postings": 19
-  },
-  {
-   "a": "Python",
-   "b": "Rails",
-   "postings": 19
-  },
-  {
-   "a": "Python",
-   "b": "Spring",
-   "postings": 19
-  },
-  {
-   "a": "Rails",
+   "a": "Ruby",
    "b": "TypeScript",
    "postings": 19
   },
   {
-   "a": "Rust",
-   "b": "TypeScript",
+   "a": "Spring",
+   "b": "Terraform",
    "postings": 19
-  },
-  {
-   "a": "TypeScript",
-   "b": "iOS",
-   "postings": 19
-  },
-  {
-   "a": "Angular",
-   "b": "Kafka",
-   "postings": 18
-  },
-  {
-   "a": "Azure",
-   "b": "Testing",
-   "postings": 18
   }
  ],
  "seniority": [
   {
    "key": "senior",
-   "postings": 1419
+   "postings": 1430
   },
   {
    "key": "unknown",
-   "postings": 1141
+   "postings": 1124
   },
   {
    "key": "lead",
-   "postings": 587
+   "postings": 577
   },
   {
    "key": "mid",
-   "postings": 415
+   "postings": 421
   },
   {
    "key": "intern",
@@ -3377,21 +3389,21 @@
   },
   {
    "key": "junior",
-   "postings": 130
+   "postings": 129
   }
  ],
  "work_mode": [
   {
    "key": "onsite",
-   "postings": 1953
+   "postings": 1944
   },
   {
    "key": "hybrid",
-   "postings": 1086
+   "postings": 1082
   },
   {
    "key": "remote",
-   "postings": 803
+   "postings": 805
   }
  ],
  "companies": [
@@ -3401,7 +3413,7 @@
   },
   {
    "company": "SwissPeak Partners GmbH",
-   "postings": 69
+   "postings": 74
   },
   {
    "company": "Actcareers",
@@ -3409,15 +3421,15 @@
   },
   {
    "company": "Decathlontechnology",
-   "postings": 44
-  },
-  {
-   "company": "databricks",
    "postings": 42
   },
   {
-   "company": "MY Humancapital GmbH",
-   "postings": 34
+   "company": "databricks",
+   "postings": 38
+  },
+  {
+   "company": "virtual7 GmbH",
+   "postings": 32
   },
   {
    "company": "Mistral.ai",
@@ -3428,26 +3440,26 @@
    "postings": 29
   },
   {
-   "company": "virtual7 GmbH",
-   "postings": 29
+   "company": "Skdse",
+   "postings": 28
   },
   {
    "company": "Wavestone Germany AG",
    "postings": 28
   },
   {
-   "company": "Deliveroo",
+   "company": "celonis",
    "postings": 26
   },
   {
-   "company": "celonis",
+   "company": "Harmattan Ai",
    "postings": 25
   }
  ],
  "sources": [
   {
    "source": "arbeitnow",
-   "postings": 3831
+   "postings": 3820
   },
   {
    "source": "remotive",
@@ -3456,10 +3468,10 @@
  ],
  "salaries": {
   "EUR": {
-   "postings": 275,
+   "postings": 282,
    "p25": 54000,
-   "median": 66000,
-   "p75": 80000,
+   "median": 66500,
+   "p75": 80525,
    "by_skill": [
     {
      "skill": "Microservices",
@@ -3467,8 +3479,13 @@
      "median": 87500
     },
     {
+     "skill": "Scala",
+     "postings": 72,
+     "median": 87050
+    },
+    {
      "skill": "Terraform",
-     "postings": 23,
+     "postings": 24,
      "median": 85000
     },
     {
@@ -3477,14 +3494,14 @@
      "median": 83750
     },
     {
-     "skill": "Scala",
-     "postings": 70,
-     "median": 83000
-    },
-    {
      "skill": "PostgreSQL",
      "postings": 16,
      "median": 80500
+    },
+    {
+     "skill": "Kafka",
+     "postings": 5,
+     "median": 80000
     },
     {
      "skill": "Node.js",
@@ -3507,18 +3524,13 @@
      "median": 79000
     },
     {
-     "skill": "Kafka",
-     "postings": 4,
-     "median": 78400
-    },
-    {
      "skill": "CSS",
      "postings": 16,
      "median": 77938
     },
     {
      "skill": "Airflow",
-     "postings": 7,
+     "postings": 9,
      "median": 77500
     },
     {
@@ -3527,33 +3539,28 @@
      "median": 77500
     },
     {
-     "skill": "Go",
-     "postings": 11,
-     "median": 76800
-    },
-    {
      "skill": "Redis",
      "postings": 5,
      "median": 76800
     },
     {
+     "skill": "Kubernetes",
+     "postings": 42,
+     "median": 76150
+    },
+    {
      "skill": "AWS",
-     "postings": 44,
+     "postings": 45,
      "median": 75500
     },
     {
      "skill": "GCP",
-     "postings": 29,
-     "median": 75500
-    },
-    {
-     "skill": "Kubernetes",
-     "postings": 39,
+     "postings": 30,
      "median": 75500
     },
     {
      "skill": "LLMs",
-     "postings": 55,
+     "postings": 57,
      "median": 75500
     },
     {
@@ -3563,7 +3570,7 @@
     },
     {
      "skill": "dbt",
-     "postings": 14,
+     "postings": 16,
      "median": 75500
     },
     {
@@ -3577,19 +3584,19 @@
      "median": 75000
     },
     {
-     "skill": "Python",
-     "postings": 87,
-     "median": 74000
-    },
-    {
      "skill": "CI/CD",
      "postings": 59,
      "median": 72500
     },
     {
-     "skill": "Azure",
-     "postings": 39,
-     "median": 70000
+     "skill": "Python",
+     "postings": 91,
+     "median": 72500
+    },
+    {
+     "skill": "Go",
+     "postings": 12,
+     "median": 72150
     },
     {
      "skill": "Linux",
@@ -3597,13 +3604,23 @@
      "median": 70000
     },
     {
+     "skill": "Azure",
+     "postings": 40,
+     "median": 69000
+    },
+    {
      "skill": "REST APIs",
-     "postings": 6,
-     "median": 68125
+     "postings": 7,
+     "median": 68700
     },
     {
      "skill": "Kotlin",
      "postings": 9,
+     "median": 67500
+    },
+    {
+     "skill": "Machine Learning",
+     "postings": 21,
      "median": 67500
     },
     {
@@ -3630,11 +3647,6 @@
      "skill": "C++",
      "postings": 15,
      "median": 65850
-    },
-    {
-     "skill": "Machine Learning",
-     "postings": 18,
-     "median": 65750
     },
     {
      "skill": "JavaScript",
@@ -3673,13 +3685,13 @@
     },
     {
      "skill": "SQL",
-     "postings": 51,
+     "postings": 55,
      "median": 61500
     },
     {
      "skill": "Git",
-     "postings": 19,
-     "median": 61250
+     "postings": 20,
+     "median": 60625
     },
     {
      "skill": "Testing",
@@ -3729,10 +3741,10 @@
    ]
   },
   "GBP": {
-   "postings": 114,
-   "p25": 62875,
-   "median": 86500,
-   "p75": 115750,
+   "postings": 105,
+   "p25": 62500,
+   "median": 84000,
+   "p75": 115000,
    "by_skill": [
     {
      "skill": "Rust",
@@ -3746,7 +3758,7 @@
     },
     {
      "skill": "Microservices",
-     "postings": 8,
+     "postings": 9,
      "median": 132500
     },
     {
@@ -3755,24 +3767,14 @@
      "median": 125000
     },
     {
-     "skill": "Kafka",
-     "postings": 8,
-     "median": 120000
-    },
-    {
-     "skill": "Node.js",
-     "postings": 4,
-     "median": 118350
+     "skill": "Kubernetes",
+     "postings": 12,
+     "median": 117250
     },
     {
      "skill": "Go",
-     "postings": 26,
-     "median": 117000
-    },
-    {
-     "skill": "Kubernetes",
-     "postings": 18,
-     "median": 117000
+     "postings": 21,
+     "median": 116000
     },
     {
      "skill": "PyTorch",
@@ -3780,13 +3782,23 @@
      "median": 116000
     },
     {
-     "skill": "Django",
-     "postings": 5,
+     "skill": "Kafka",
+     "postings": 6,
      "median": 115000
     },
     {
-     "skill": "Python",
-     "postings": 51,
+     "skill": "Node.js",
+     "postings": 7,
+     "median": 115000
+    },
+    {
+     "skill": "Django",
+     "postings": 3,
+     "median": 110000
+    },
+    {
+     "skill": "PostgreSQL",
+     "postings": 13,
      "median": 105000
     },
     {
@@ -3796,12 +3808,22 @@
     },
     {
      "skill": "Docker",
-     "postings": 16,
+     "postings": 14,
      "median": 101250
     },
     {
+     "skill": "LLMs",
+     "postings": 20,
+     "median": 100000
+    },
+    {
      "skill": "Machine Learning",
-     "postings": 25,
+     "postings": 23,
+     "median": 100000
+    },
+    {
+     "skill": "Python",
+     "postings": 47,
      "median": 100000
     },
     {
@@ -3810,54 +3832,29 @@
      "median": 100000
     },
     {
-     "skill": "LLMs",
-     "postings": 18,
-     "median": 99950
-    },
-    {
      "skill": "Vue",
      "postings": 4,
      "median": 99000
     },
     {
      "skill": "SQL",
-     "postings": 19,
+     "postings": 17,
      "median": 97500
     },
     {
-     "skill": "Java",
-     "postings": 10,
-     "median": 96250
-    },
-    {
-     "skill": "Scala",
-     "postings": 58,
-     "median": 96000
-    },
-    {
-     "skill": "Android",
-     "postings": 9,
-     "median": 95000
-    },
-    {
-     "skill": "GCP",
-     "postings": 19,
-     "median": 95000
+     "skill": "Snowflake",
+     "postings": 5,
+     "median": 97500
     },
     {
      "skill": "iOS",
-     "postings": 9,
+     "postings": 7,
      "median": 95000
     },
     {
-     "skill": "Snowflake",
-     "postings": 6,
-     "median": 93750
-    },
-    {
-     "skill": "PostgreSQL",
-     "postings": 12,
-     "median": 91250
+     "skill": "Scala",
+     "postings": 54,
+     "median": 91350
     },
     {
      "skill": "AWS",
@@ -3865,9 +3862,14 @@
      "median": 90000
     },
     {
-     "skill": "CI/CD",
-     "postings": 25,
-     "median": 86500
+     "skill": "GCP",
+     "postings": 18,
+     "median": 90000
+    },
+    {
+     "skill": "Terraform",
+     "postings": 13,
+     "median": 90000
     },
     {
      "skill": "Linux",
@@ -3880,29 +3882,29 @@
      "median": 86250
     },
     {
-     "skill": "Kotlin",
-     "postings": 6,
-     "median": 83500
+     "skill": "CI/CD",
+     "postings": 24,
+     "median": 85250
     },
     {
-     "skill": "React",
-     "postings": 26,
-     "median": 82500
+     "skill": "Android",
+     "postings": 8,
+     "median": 81500
     },
     {
-     "skill": "Terraform",
-     "postings": 11,
-     "median": 82500
-    },
-    {
-     "skill": "Swift",
-     "postings": 3,
+     "skill": "Java",
+     "postings": 7,
      "median": 78000
     },
     {
      "skill": "TypeScript",
-     "postings": 17,
-     "median": 77500
+     "postings": 16,
+     "median": 76750
+    },
+    {
+     "skill": "React",
+     "postings": 22,
+     "median": 76250
     },
     {
      "skill": "JavaScript",
@@ -3915,23 +3917,28 @@
      "median": 73750
     },
     {
-     "skill": "Agile",
-     "postings": 21,
-     "median": 65500
+     "skill": "GraphQL",
+     "postings": 4,
+     "median": 70000
     },
     {
-     "skill": "GraphQL",
-     "postings": 3,
-     "median": 65000
+     "skill": "Kotlin",
+     "postings": 6,
+     "median": 66000
+    },
+    {
+     "skill": "Agile",
+     "postings": 22,
+     "median": 65250
+    },
+    {
+     "skill": "Git",
+     "postings": 6,
+     "median": 61250
     },
     {
      "skill": "C#",
      "postings": 3,
-     "median": 60000
-    },
-    {
-     "skill": "Git",
-     "postings": 5,
      "median": 60000
     },
     {
@@ -3952,15 +3959,20 @@
    ]
   },
   "USD": {
-   "postings": 50,
-   "p25": 122500,
-   "median": 183750,
-   "p75": 205000,
+   "postings": 51,
+   "p25": 125000,
+   "median": 187500,
+   "p75": 215000,
    "by_skill": [
     {
      "skill": "Linux",
      "postings": 8,
      "median": 250000
+    },
+    {
+     "skill": "Agile",
+     "postings": 3,
+     "median": 230000
     },
     {
      "skill": "CI/CD",
@@ -3986,6 +3998,21 @@
      "skill": "TypeScript",
      "postings": 6,
      "median": 194500
+    },
+    {
+     "skill": "Android",
+     "postings": 4,
+     "median": 190500
+    },
+    {
+     "skill": "LLMs",
+     "postings": 13,
+     "median": 190500
+    },
+    {
+     "skill": "iOS",
+     "postings": 4,
+     "median": 190500
     },
     {
      "skill": "Terraform",
@@ -4024,7 +4051,7 @@
     },
     {
      "skill": "Python",
-     "postings": 24,
+     "postings": 26,
      "median": 180000
     },
     {
@@ -4053,6 +4080,11 @@
      "median": 140000
     },
     {
+     "skill": "SQL",
+     "postings": 3,
+     "median": 140000
+    },
+    {
      "skill": "JavaScript",
      "postings": 4,
      "median": 135250
@@ -4060,11 +4092,6 @@
     {
      "skill": "AWS",
      "postings": 13,
-     "median": 120000
-    },
-    {
-     "skill": "LLMs",
-     "postings": 11,
      "median": 120000
     },
     {
